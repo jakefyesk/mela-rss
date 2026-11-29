@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:06:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:55:36 +0000</lastBuildDate>
+    <item>
+      <title>1000 Layer Potatoes</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/1000-layer-potatoes</link>
+      <description>The potato side I make for dinner parties. Thin slices layered with garlic butter, pressed overnight and fried until crisp. — 8 servings · PT15H25M</description>
+      <guid isPermaLink="false">2548e90ba82b68a0ce6593bd128e8d4c9b07f84a</guid>
+      <pubDate>Sun, 29 Nov 2026 00:45:06 +0000</pubDate>
+    </item>
     <item>
       <title>Whipped Onion Dip with Seasonal Vegetables</title>
       <link>https://www.andy-cooks.com/blogs/recipes/whipped-onion-dip-with-seasonal-vegetables</link>
@@ -350,13 +357,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/arancini-alla-norma</link>
       <description>These vegetarian arancini are filled with eggplant, basil, ricotta and tomato, then crumbed and fried until golden and crisp. — 10 servings · PT2H30M</description>
       <guid isPermaLink="false">eb9103164c3cdac3884ed6f35fa653464f3a03cc</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quick pickled cucumber</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/quick-pickled-cucumber</link>
-      <description>This is my quick pickled cucumber with dill, chilli and peppercorns—ready once cooled and handy for cheese boards, salads or avocado toast. — 12 servings · PT20M</description>
-      <guid isPermaLink="false">f04742bf9390676468a143100d479c6e2c59b6cb</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>
