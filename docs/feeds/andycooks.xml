@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:05:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:45:38 +0000</lastBuildDate>
+    <item>
+      <title>Sizzling Beef</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/sizzling-beef</link>
+      <description>My sizzling beef with tender oyster blade, onion and ginger in a glossy oyster sauce, served on a hot cast iron plate. Ready in 30 minutes. — 2 servings · PT30M</description>
+      <guid isPermaLink="false">2502fd07ec2bc495a21c0a3a44b20f3b07e621af</guid>
+      <pubDate>Tue, 01 Dec 2026 00:13:09 +0000</pubDate>
+    </item>
     <item>
       <title>1000 Layer Potatoes</title>
       <link>https://www.andy-cooks.com/blogs/recipes/1000-layer-potatoes</link>
@@ -350,13 +357,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/adana-kebab</link>
       <description>This is my Adana kebab with hand-minced lamb grilled over charcoal, warm flatbreads, grilled bullhorn peppers and a fresh sumac salad. — 6 servings · PT1H20M</description>
       <guid isPermaLink="false">adc88b1beecc8bb6b72e6d7f7b597b3b9c17e32e</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Arancini alla norma</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/arancini-alla-norma</link>
-      <description>These vegetarian arancini are filled with eggplant, basil, ricotta and tomato, then crumbed and fried until golden and crisp. — 10 servings · PT2H30M</description>
-      <guid isPermaLink="false">eb9103164c3cdac3884ed6f35fa653464f3a03cc</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>

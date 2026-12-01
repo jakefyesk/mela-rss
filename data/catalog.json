@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T18:03:46.164711+00:00",
-  "count": 748,
+  "generated_at": "2026-12-01T13:44:12.982564+00:00",
+  "count": 749,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -20379,7 +20379,7 @@
       "content_hash": "c5b800533b0ccfe73ed35f0736edd85b6bd30900",
       "content_fingerprint": "fe746a9033a18f850aa04af52dd3f910e1a7c33c",
       "last_seen_at": "2026-10-11T11:57:24.391933+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "2e5d408e0b853c4dce83b441549fa1688e5fd29e": {
@@ -30920,6 +30920,54 @@
       "content_hash": "2fea31e0347d6fc01191dbcbf2e7fe9f1508b725",
       "content_fingerprint": "79f02515ceb8c0e4647412a290e437af4aaf97aa",
       "last_seen_at": "2026-11-29T14:54:10.152777+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "2502fd07ec2bc495a21c0a3a44b20f3b07e621af": {
+      "dedup_key": "2502fd07ec2bc495a21c0a3a44b20f3b07e621af",
+      "source": "andycooks",
+      "source_url": "https://www.andy-cooks.com/blogs/recipes/sizzling-beef",
+      "page_url": "https://www.andy-cooks.com/blogs/recipes/sizzling-beef",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Sizzling Beef",
+      "text": "My sizzling beef with tender oyster blade, onion and ginger in a glossy oyster sauce, served on a hot cast iron plate. Ready in 30 minutes.",
+      "author": "Andy Hearnden",
+      "cuisine": "Chinese",
+      "categories": [
+        "Dinner",
+        "Sizzling Beef",
+        "Chinese",
+        "Beef",
+        "Stir Fry",
+        "Wok",
+        "Quick",
+        "Chinese sizzling beef recipe",
+        "sizzling beef with oyster sauce",
+        "tender oyster blade beef",
+        "beef stir fry with onion and ginger",
+        "cast iron plate sizzling beef",
+        "Chinese beef stir fry with rice"
+      ],
+      "ingredients": "500g beef oyster blade (trimmed weight)\n1/2 tbsp vegetable oil\n1/2 tbsp Shaoxing cooking wine\n1/2 tbsp light soy sauce\n1/4 tsp baking soda\n3 tsp cornflour\n1/2 tsp sesame oil\nMSG, to taste (optional)\n1 brown onion\n2 tbsp neutral flavoured oil\n2 tbsp oyster sauce\n1/2 tbsp light soy sauce\n1/2 tsp dark soy sauce\n1/2 tbsp brown sugar\n1/4 cup beef stock\n1 thumb sized piece ginger\n2 cloves garlic\n2 spring onions\nMSG, to taste (optional)",
+      "instructions": "MARINATE THE BEEF\nPreheat the oven to 230°C (450°F). Add the sizzler and leave to heat for 10-15 minutes.\nTrim and slice the oyster blade into strips against the grain, about…\nTrim and slice the oyster blade into strips against the grain, about 1cm thick.\nMarinate the sliced beef in a medium sized bowl with the oil,…\nMarinate the sliced beef in a medium sized bowl with the oil, Shaoxing, light soy sauce, baking soda, cornflour, sesame oil and ¼ tsp of MSG (if using). Use a spoon to mix the beef through the marinade until evenly coated. Set aside to marinate for 15 minutes.\nPREP THE STIR FRY\nPeel, then slice the brown onion in half. Slice each half into thick, even sized pieces, in the same direction as the grain. Use your hands to separate the layers so they cook evenly.\nPeel and finely grate the garlic and ginger.\nSlice the whites of the spring onions into 2cm pieces. Finely slice the green tops. Keep both ends separate.\nCOOK THE STIR FRY\nHeat a wok over high heat and add the oil. Once the oil’s hot, add the onion and toss through the oil. Next, add the beef and sear on one side for 30 seconds.\nAdd the garlic and ginger with the whites of the spring onions. Toss through for 30 seconds.\nDeglaze the wok with beef stock, light soy sauce, dark soy sauce,…\nDeglaze the wok with beef stock, light soy sauce, dark soy sauce, brown sugar and oyster sauce. Toss the beef through this sauce and simmer until thick. Add the greens of the spring onions and season with a pinch of MSG (if using).\nCarefully remove the hot cast iron sizzler from the oven and place…\nCarefully remove the hot cast iron sizzler from the oven and place it on a heatproof board. Use a wok spatula to carefully spoon the hot beef from the wok onto the cast iron.",
+      "notes": "",
+      "nutrition": "",
+      "yield_": "2 servings",
+      "prep_time": "PT20M",
+      "cook_time": "PT10M",
+      "total_time": "PT30M",
+      "prep_minutes": 20,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "image_url": "https://www.andy-cooks.com/cdn/shop/files/Andy_Cooks_-_Sizzling_Beef_Recipe.jpg?crop=center&height=1200&v=1796083985&width=1200",
+      "local_image": "",
+      "published_at": "2026-12-01T00:13:09+00:00",
+      "discovered_at": "2026-12-01T13:44:12.982564+00:00",
+      "content_hash": "56bab862499cc05595cefbb4560186aa8e013abd",
+      "content_fingerprint": "de75bbc8c2eb01f1a5851ee20e688d7af3c42093",
+      "last_seen_at": "2026-12-01T13:44:12.982564+00:00",
       "in_feed": true,
       "backfill": false
     }
