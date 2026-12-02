@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:48:24 +0000</lastBuildDate>
+    <item>
+      <title>Spanakopita</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/spanakopita</link>
+      <description>My spanakopita with spinach, feta, kefalotyri, dill and mint, rolled in buttered phyllo and baked into a golden spiral. — 6 servings · PT1H25M</description>
+      <guid isPermaLink="false">fc3d9f12e85a3049115ef2fd30c975b6560bffa5</guid>
+      <pubDate>Wed, 02 Dec 2026 04:31:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lamb Keema (Curry)</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/lamb-keema-curry</link>
+      <description>My lamb keema is a one-pot mince curry with whole spices, potatoes and peas. Ready in 40 minutes, great for meal prep, and served with rice or naan. — 4 servings · PT40M</description>
+      <guid isPermaLink="false">a69e0eb27524245255ec46f1eda51a7b4c488189</guid>
+      <pubDate>Wed, 02 Dec 2026 01:06:38 +0000</pubDate>
+    </item>
     <item>
       <title>Sizzling Beef</title>
       <link>https://www.andy-cooks.com/blogs/recipes/sizzling-beef</link>
@@ -343,20 +357,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/pan-fried-chicken</link>
       <description>This is my method for pan-fried chicken breast with golden, crispy skin and juicy meat, finished with a simple low-and-slow cook. — 1 serving · PT1H25M</description>
       <guid isPermaLink="false">706f180f5e11e6692f62068c0a1f426a8bd6794e</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chicken stir fry</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/chicken-stir-fry</link>
-      <description>This simple chicken stir fry uses velveting for tender chicken, crisp capsicum, garlic and spring onions in a savoury soy and oyster sauce. — 4 servings · PT1H15M</description>
-      <guid isPermaLink="false">9a3aab5fe0c56f7fe1956549f36ae591325a83ad</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adana kebab</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/adana-kebab</link>
-      <description>This is my Adana kebab with hand-minced lamb grilled over charcoal, warm flatbreads, grilled bullhorn peppers and a fresh sumac salad. — 6 servings · PT1H20M</description>
-      <guid isPermaLink="false">adc88b1beecc8bb6b72e6d7f7b597b3b9c17e32e</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>
