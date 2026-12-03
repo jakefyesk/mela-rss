@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:48:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:14:58 +0000</lastBuildDate>
+    <item>
+      <title>Chicken Chow Mein</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/chicken-chow-mein</link>
+      <description>Takeaway-style chicken chow mein at home: tender velveted chicken, egg noodles and crunchy vegetables tossed in soy and oyster sauce. — 4 servings · PT45M</description>
+      <guid isPermaLink="false">33d6f01f21811e414b1ec21aa6ebeb15a4c226c9</guid>
+      <pubDate>Thu, 03 Dec 2026 00:38:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mapo Tofu</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/mapo-tofu</link>
+      <description>Spicy, numbing and savoury. Silken tofu and pork mince simmered in doubanjiang, chilli crisp and toasted Sichuan pepper. — 4 servings · PT30M</description>
+      <guid isPermaLink="false">cac9784cf6ee7a5758828899652725a66df4eb1a</guid>
+      <pubDate>Wed, 02 Dec 2026 23:29:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beef Chow Fun</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/beef-chow-fun</link>
+      <description>My beef chow fun with fresh wide rice noodles, tender flank steak, bean sprouts and spring onion, stir-fried in a smoking hot wok. — 2 servings · PT45M</description>
+      <guid isPermaLink="false">e49aa3923b3137abd9c1d6b23069fbda04f6b613</guid>
+      <pubDate>Wed, 02 Dec 2026 23:26:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Egg Drop Soup</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/egg-drop-soup</link>
+      <description>Egg drop soup with homemade chicken stock, soy, sesame and silky egg ribbons. The soup I used to get at my local Chinese in NZ. — 3 servings · PT1H15M</description>
+      <guid isPermaLink="false">8a66d99a2f9d8844074b0c9cbd44698b34da74c1</guid>
+      <pubDate>Wed, 02 Dec 2026 23:23:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pork &amp; Prawn Siu Mai (Shumai)</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/pork-prawn-siu-mai-shumai</link>
+      <description>Juicy pork and prawn siu mai (shumai) with shiitake, wrapped in wonton wrappers and steamed in 8 minutes. — 4 servings · PT2H</description>
+      <guid isPermaLink="false">59281aed7d53e001993f313462176cf51ea29941</guid>
+      <pubDate>Wed, 02 Dec 2026 23:15:23 +0000</pubDate>
+    </item>
     <item>
       <title>Spanakopita</title>
       <link>https://www.andy-cooks.com/blogs/recipes/spanakopita</link>
@@ -323,41 +358,6 @@
       <description>These roast potatoes are parboiled in beef stock, roughed up and cooked in tallow for a deeply savoury flavour and shatteringly crisp crust. — 8 servings · PT1H50M</description>
       <guid isPermaLink="false">3e353443bf8afa9ac8a6c61e4b3e050a963a5cca</guid>
       <pubDate>Wed, 14 Oct 2026 14:12:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grilled chicken drumsticks with fish sauce marinade</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/chicken-drumsticks</link>
-      <description>These grilled chicken drumsticks are marinated with fish sauce, ginger, turmeric and chilli for juicy meat and golden, flavour-packed skin. — 6 servings · PT2H20M</description>
-      <guid isPermaLink="false">cd4c57d14a14c669ce7adb5f2e0a61620cc4ffda</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grilled coconut chilli chicken</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/coconut-chilli-chicken</link>
-      <description>This is my grilled coconut chilli chicken with a smoky char, juicy meat and fresh cucumber, spring onions and pomegranate to serve. — 4 servings · PT4H30M</description>
-      <guid isPermaLink="false">5527a63489ba39ef73462d24407f542058d41017</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beer can chicken</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/beer-can-chicken</link>
-      <description>This beer can chicken is a favourite Aussie BBQ method, roasted with olive oil and BBQ rub for juicy meat and easy cooking in the oven or BBQ. — 4 servings · PT1H20M</description>
-      <guid isPermaLink="false">55a1486cf88e38c54bd793d0f55a8d71268f71b0</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Toowoomba pasta</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/toowoomba-pasta</link>
-      <description>This is my creamy Toowoomba pasta with prawns, mushrooms, garlic, gochugaru, cream and Parmesan, finished with spring onions. — 4 servings · PT55M</description>
-      <guid isPermaLink="false">65553994e9ea093a291b09240a1de9aa0090abcf</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pan-fried chicken</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/pan-fried-chicken</link>
-      <description>This is my method for pan-fried chicken breast with golden, crispy skin and juicy meat, finished with a simple low-and-slow cook. — 1 serving · PT1H25M</description>
-      <guid isPermaLink="false">706f180f5e11e6692f62068c0a1f426a8bd6794e</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

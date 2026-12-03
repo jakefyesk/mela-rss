@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:48:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:14:58 +0000</lastBuildDate>
+    <item>
+      <title>Chicken Chow Mein</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/chicken-chow-mein</link>
+      <description>Takeaway-style chicken chow mein at home: tender velveted chicken, egg noodles and crunchy vegetables tossed in soy and oyster sauce. — 4 servings · PT45M</description>
+      <guid isPermaLink="false">33d6f01f21811e414b1ec21aa6ebeb15a4c226c9</guid>
+      <pubDate>Thu, 03 Dec 2026 00:38:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mapo Tofu</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/mapo-tofu</link>
+      <description>Spicy, numbing and savoury. Silken tofu and pork mince simmered in doubanjiang, chilli crisp and toasted Sichuan pepper. — 4 servings · PT30M</description>
+      <guid isPermaLink="false">cac9784cf6ee7a5758828899652725a66df4eb1a</guid>
+      <pubDate>Wed, 02 Dec 2026 23:29:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beef Chow Fun</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/beef-chow-fun</link>
+      <description>My beef chow fun with fresh wide rice noodles, tender flank steak, bean sprouts and spring onion, stir-fried in a smoking hot wok. — 2 servings · PT45M</description>
+      <guid isPermaLink="false">e49aa3923b3137abd9c1d6b23069fbda04f6b613</guid>
+      <pubDate>Wed, 02 Dec 2026 23:26:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Egg Drop Soup</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/egg-drop-soup</link>
+      <description>Egg drop soup with homemade chicken stock, soy, sesame and silky egg ribbons. The soup I used to get at my local Chinese in NZ. — 3 servings · PT1H15M</description>
+      <guid isPermaLink="false">8a66d99a2f9d8844074b0c9cbd44698b34da74c1</guid>
+      <pubDate>Wed, 02 Dec 2026 23:23:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pork &amp; Prawn Siu Mai (Shumai)</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/pork-prawn-siu-mai-shumai</link>
+      <description>Juicy pork and prawn siu mai (shumai) with shiitake, wrapped in wonton wrappers and steamed in 8 minutes. — 4 servings · PT2H</description>
+      <guid isPermaLink="false">59281aed7d53e001993f313462176cf51ea29941</guid>
+      <pubDate>Wed, 02 Dec 2026 23:15:23 +0000</pubDate>
+    </item>
     <item>
       <title>Spanakopita</title>
       <link>https://www.andy-cooks.com/blogs/recipes/spanakopita</link>
@@ -673,41 +708,6 @@
       <description>These Wagyu gyoza have a crisp lace, ginger and cabbage filling, and a generous caviar topping for a fancy Japanese-inspired snack. — 6 servings · PT1H10M</description>
       <guid isPermaLink="false">2f8efdab70350c7aa9e689c527bc6933506f0f7c</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wagyu beef soup noodle</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wagyu-beef-soup-noodle</link>
-      <description>This is my spicy Wagyu beef soup noodle recipe with chilli bean broth, fresh wheat noodles, bok choy and aromatic toasted spices. — 4 servings · PT2H</description>
-      <guid isPermaLink="false">4ff28f734e92b389a34eb0ca5cc0f31ee3a72f66</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wagyu donburi</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wagyu-donburi</link>
-      <description>This is my Wagyu donburi with tender ribeye, short-grain rice, king oyster mushroom, egg yolk and a soy, sake and mirin sauce. — 2 servings · PT50M</description>
-      <guid isPermaLink="false">605f08860e121490643bb6605a76ab9998aff2cf</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bún bò Huế (Vietnamese Beef Noodles)</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/vietnamese-beef-noodle-soup</link>
-      <description>This is my rich, spicy Bún bò Huế with beef, pork, round rice noodles, herbs, bean sprouts and lime. — 8 servings · PT7H</description>
-      <guid isPermaLink="false">562e2f88c0a418143914b5f44405ab91fbcc214d</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vegetable spring rolls</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/vegetable-spring-rolls</link>
-      <description>These crispy vegetable spring rolls are packed with wok-fried veg and served with a spicy lime, fish sauce and ginger dipping sauce. — 4 servings · PT40M</description>
-      <guid isPermaLink="false">65396337c4f9e99c857aa8c1f414784e55844176</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vegemite scroll with garlic butter</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/vegemite-scrolls-with-garlic-butter</link>
-      <description>These Australian Vegemite and cheddar scrolls are baked until golden, then brushed with chilli garlic butter for a savoury snack or lunch. — 9 servings · PT2H20M</description>
-      <guid isPermaLink="false">c98e2fa9764ec4526c43a604e481530c61b3ae48</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
