@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:51:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:47:30 +0000</lastBuildDate>
+    <item>
+      <title>Brown Butter Sage Chips</title>
+      <link>https://justinesnacks.com/brown-butter-sage-chips/</link>
+      <description>After I learned you can make nearly perfect crispy sage in the oven, I haven't stopped. It's a multifunctional trick, but this is my best invention with it yet. All you need is ten minutes, and you'll have the appetizer everyone is asking about. And I mean everyone. — 8 servings · PT15M</description>
+      <guid isPermaLink="false">90bc0d3ccd54ad53d385bf790f3a23e1405e6ce5</guid>
+      <pubDate>Mon, 07 Dec 2026 00:35:35 +0000</pubDate>
+    </item>
     <item>
       <title>Chicken Chow Mein</title>
       <link>https://www.andy-cooks.com/blogs/recipes/chicken-chow-mein</link>
@@ -701,13 +708,6 @@
       <description>This wagyu katsu sando pairs crispy panko-coated beef with tonkatsu sauce, soft milk bread and thinly sliced cabbage. — 2 servings · PT30M</description>
       <guid isPermaLink="false">e0e8794c8a27a5a5aecfaf4147825f6897e4d2b3</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wagyu gyoza with caviar</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wagyu-gyoza</link>
-      <description>These Wagyu gyoza have a crisp lace, ginger and cabbage filling, and a generous caviar topping for a fancy Japanese-inspired snack. — 6 servings · PT1H10M</description>
-      <guid isPermaLink="false">2f8efdab70350c7aa9e689c527bc6933506f0f7c</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

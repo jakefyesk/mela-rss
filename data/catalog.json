@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-06T23:49:55.615538+00:00",
-  "count": 757,
+  "generated_at": "2026-12-07T05:46:03.895834+00:00",
+  "count": 758,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -21002,7 +21002,7 @@
       "content_hash": "9e291dc43ef1f4761701d23b7515bbf10044dcb8",
       "content_fingerprint": "3c2fd2fdbc075b233be0c7c01047dfd887a6ae69",
       "last_seen_at": "2026-10-14T03:08:35.838531+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "4ff28f734e92b389a34eb0ca5cc0f31ee3a72f66": {
@@ -31360,6 +31360,44 @@
       "content_fingerprint": "a391580c743cd7d8141e36fa7cd505ea60fa871a",
       "last_seen_at": "2026-12-04T12:31:18.895173+00:00",
       "in_feed": false,
+      "backfill": false
+    },
+    "90bc0d3ccd54ad53d385bf790f3a23e1405e6ce5": {
+      "dedup_key": "90bc0d3ccd54ad53d385bf790f3a23e1405e6ce5",
+      "source": "justinesnacks",
+      "source_url": "https://justinesnacks.com/brown-butter-sage-chips",
+      "page_url": "https://justinesnacks.com/brown-butter-sage-chips/",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Brown Butter Sage Chips",
+      "text": "After I learned you can make nearly perfect crispy sage in the oven, I haven't stopped. It's a multifunctional trick, but this is my best invention with it yet. All you need is ten minutes, and you'll have the appetizer everyone is asking about. And I mean everyone.",
+      "author": "Justine Doiron",
+      "cuisine": "American",
+      "categories": [
+        "Snack",
+        "flavored potato chips",
+        "potato chips"
+      ],
+      "ingredients": "4 tablespoons salted butter\n8-10 sage leaves\n2 sprigs thyme\n1 bag kettle cooked potato chips\nParmesan cheese (for topping)",
+      "instructions": "Preheat the oven to 375°F.\nAdd 4 tablespoons of salted butter, 8-10 sage leaves, and thyme to a light-colored quarter sheet pan.\nRoast for 8-10 minutes, checking halfway through and shaking the pan so the butter coats the sage. Around the 8 minute mark, you’ll see the sage is crispy and the butter is browned.\nAdd your kettle cooked potato chips and mix really well. The brown butter is useless if you don’t get it all over the chips!\nGrate some parmesan over top and let these hang out at room temperature until you want to serve them.\nRight before serving, pop them back in the oven for 2 minutes to warm up.",
+      "notes": "",
+      "nutrition": "Calories: 154 kcal\nProtein: 2 g\nCarbs: 14 g\nFat: 10 g\nServing size: 1 oz",
+      "yield_": "8 servings",
+      "prep_time": "PT5M",
+      "cook_time": "PT10M",
+      "total_time": "PT15M",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "total_minutes": 15,
+      "image_url": "https://justinesnacks.com/wp-content/uploads/2026/12/Brown-Butter-Sage-Chips.jpg",
+      "local_image": "",
+      "published_at": "2026-12-07T00:35:35+00:00",
+      "discovered_at": "2026-12-07T05:46:03.895834+00:00",
+      "content_hash": "ea7c4cc64ad18a694d2c352ac30eaf3132799a37",
+      "content_fingerprint": "e697a040ca99cd5ad066c4aaa8efbdacf3e73729",
+      "last_seen_at": "2026-12-07T05:46:03.895834+00:00",
+      "in_feed": true,
       "backfill": false
     }
   },
