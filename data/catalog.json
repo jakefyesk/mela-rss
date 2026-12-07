@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-07T05:46:03.895834+00:00",
-  "count": 758,
+  "generated_at": "2026-12-07T18:10:10.012988+00:00",
+  "count": 759,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -20961,7 +20961,7 @@
       "content_hash": "0f09bbe53df6645d03f51cc36c863bb63157c04f",
       "content_fingerprint": "db12df3161e1ae7884abe2a5f2a6ba5164073ea5",
       "last_seen_at": "2026-10-14T03:08:35.838531+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "2f8efdab70350c7aa9e689c527bc6933506f0f7c": {
@@ -31365,7 +31365,7 @@
     "90bc0d3ccd54ad53d385bf790f3a23e1405e6ce5": {
       "dedup_key": "90bc0d3ccd54ad53d385bf790f3a23e1405e6ce5",
       "source": "justinesnacks",
-      "source_url": "https://justinesnacks.com/brown-butter-sage-chips",
+      "source_url": "https://justinesnacks.com/brown-butter-sage-chips/",
       "page_url": "https://justinesnacks.com/brown-butter-sage-chips/",
       "mode": "link_through",
       "category": "recipe",
@@ -31397,6 +31397,46 @@
       "content_hash": "ea7c4cc64ad18a694d2c352ac30eaf3132799a37",
       "content_fingerprint": "e697a040ca99cd5ad066c4aaa8efbdacf3e73729",
       "last_seen_at": "2026-12-07T05:46:03.895834+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "a8b0b02a74e60ee5c680fc703b4dbbc1f9dcc02f": {
+      "dedup_key": "a8b0b02a74e60ee5c680fc703b4dbbc1f9dcc02f",
+      "source": "justinesnacks",
+      "source_url": "https://justinesnacks.com/pull-apart-olive-bread",
+      "page_url": "https://justinesnacks.com/pull-apart-olive-bread/",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Pull-Apart Olive Bread",
+      "text": "With layers of salty, cheesy, buttery olive filling, this fun and easy twist on a savory monkey bread is always my go-to when I'm making a bread for a holiday party, or for a bunch of olive lovers. The amount of layers is countless, making it ideal for easy pulling apart with your hands, or slicing and revealing all the olive filling.",
+      "author": "Justine Doiron",
+      "cuisine": "American,Fusion,Mediterranean",
+      "categories": [
+        "Baking",
+        "Bread",
+        "Side Dish",
+        "olive bread",
+        "pull apart bread"
+      ],
+      "ingredients": "# For the dough:\n4 teaspoons (12g) active dry yeast\n2/3 cup (165g) warm water (between 80-95°F)\n2 2/3 cups (375g) all-purpose flour\n2 teaspoons (5g) Diamond Crystal kosher salt\n1/4 cup (55g) granulated sugar\n1 large egg\n1/4 cup (57g) salted butter (softened)\n# For the filling:\n1 (8 oz) jar pitted Mezzetta olives (kalamata or castelventrano, or a mix of both)\n1 teaspoon Calabrian chili paste\n1 ounce parmesan cheese\n# For topping:\n2 tablespoons salted butter",
+      "instructions": "Begin with the dough. In the bowl of a stand mixer whisk together 12 grams of active dry yeast and 165 grams of warm water.\nAdd 375 grams of flour, 5 grams of salt, 55 grams of sugar, and 1 large egg. Using the hook attachment, mix on medium speed until the dough is just coming together. Add the softened butter, one tablespoon at a time, mixing until it is incorporated and a tacky dough is forming. Scrape down the sides as needed.\nMix on medium-high speed for 5-8 minutes, until the dough is pulling away from the sides and passes the gluten test (see Note).\nCover and let rise for 60-90 minutes, or until doubled in size.\nDuring this time, add the entire jar of olives, 1 teaspoon of chili paste, and 1 ounce of parmesan to a food processor, process until you have a paste. Cover and set aside.\nWhen the dough is ready, line a 9-inch pie pan or cake pan with parchment paper.\nPunch the dough down and move it to a large work surface. Roll it out into a large rectangle, around 12 by 18-inches, keeping the dough 1/4-inch thick.\nSpread the olive mixture thinly over the dough, as if you’re making cinnamon buns. Don’t wash out the bowl with the olive mixture, you’ll use it later.\nOnce covered with the olive spread, use a bench scraper to cut the dough into 4-inch by 4-inch squares, so you’ll do three pieces down the 12-inch side, and four pieces down the 18-inch side with a little overhang. Layer these pieces on top of each other, olive spread side up.\nNow that you have a big stack, use a bench scraper to slice down the stack, creating 2-inch thick layered strips.\nFlip these strips to the side so all the olive layers are showing, then nestle them in a 9-inch pie dish or cake pan. This part doesn’t have to be perfect, the imperfection is half the fun.\nCover and let sit for another hour, until the dough is puffed and lightly risen.\nPreheat the oven to 375°F then bake for 25-28 minutes.\nIn the same bowl you had the olive spread, melt 2 tablespoons of butter. Mix so that it collects any leftover olive mix.\nWhen the bread is done, brush it with the melted butter, then once it’s cool enough to handle safely, serve!",
+      "notes": "",
+      "nutrition": "Calories: 283 kcal\nProtein: 5 g\nCarbs: 33 g\nFat: 13 g\nServing size: 1 slice",
+      "yield_": "10 servings",
+      "prep_time": "PT35M",
+      "cook_time": "PT25M",
+      "total_time": "PT3H",
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "total_minutes": 180,
+      "image_url": "https://justinesnacks.com/wp-content/uploads/2026/11/Baked-Pull-Apart-Olive-Bread-in-a-Baking-Dish.jpg",
+      "local_image": "",
+      "published_at": "2026-12-07T11:37:03+00:00",
+      "discovered_at": "2026-12-07T18:10:10.012988+00:00",
+      "content_hash": "c1ac2ef1fdb3bc8ee99d8688d8da31ea7d771257",
+      "content_fingerprint": "537cbd7021c2f6defe2b2040229f0ab0d3f3f692",
+      "last_seen_at": "2026-12-07T18:10:10.012988+00:00",
       "in_feed": true,
       "backfill": false
     }

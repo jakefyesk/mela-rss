@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:47:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:11:37 +0000</lastBuildDate>
+    <item>
+      <title>Pull-Apart Olive Bread</title>
+      <link>https://justinesnacks.com/pull-apart-olive-bread/</link>
+      <description>With layers of salty, cheesy, buttery olive filling, this fun and easy twist on a savory monkey bread is always my go-to when I'm making a bread for a holiday party, or for a bunch of olive lovers. The amount of layers is countless, making it ideal for easy pulling apart with your hands, or slicing and revealing all the olive filling. — 10 servings · PT3H</description>
+      <guid isPermaLink="false">a8b0b02a74e60ee5c680fc703b4dbbc1f9dcc02f</guid>
+      <pubDate>Mon, 07 Dec 2026 11:37:03 +0000</pubDate>
+    </item>
     <item>
       <title>Brown Butter Sage Chips</title>
       <link>https://justinesnacks.com/brown-butter-sage-chips/</link>
@@ -701,13 +708,6 @@
       <description>This is my cos wedge salad with creamy blue cheese and buttermilk dressing, crispy pancetta and tomatoes—quick and made for steak or BBQ. — 4 servings · PT20M</description>
       <guid isPermaLink="false">9ba103cc0dc9b4c1f7e7b55e5ac486f3de67b514</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wagyu katsu sando</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wagyu-katsu-sando</link>
-      <description>This wagyu katsu sando pairs crispy panko-coated beef with tonkatsu sauce, soft milk bread and thinly sliced cabbage. — 2 servings · PT30M</description>
-      <guid isPermaLink="false">e0e8794c8a27a5a5aecfaf4147825f6897e4d2b3</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
