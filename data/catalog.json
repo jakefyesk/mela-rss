@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-07T18:10:10.012988+00:00",
+  "generated_at": "2026-12-08T09:26:36.772051+00:00",
   "count": 759,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -31403,7 +31403,7 @@
     "a8b0b02a74e60ee5c680fc703b4dbbc1f9dcc02f": {
       "dedup_key": "a8b0b02a74e60ee5c680fc703b4dbbc1f9dcc02f",
       "source": "justinesnacks",
-      "source_url": "https://justinesnacks.com/pull-apart-olive-bread",
+      "source_url": "https://justinesnacks.com/pull-apart-olive-bread/",
       "page_url": "https://justinesnacks.com/pull-apart-olive-bread/",
       "mode": "link_through",
       "category": "recipe",
