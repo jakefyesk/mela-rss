@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:05:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:11:06 +0000</lastBuildDate>
+    <item>
+      <title>Chickpeas and Sausage a Diavola</title>
+      <link>https://justinesnacks.com/chickpeas-and-sausage-a-diavola/</link>
+      <description>"a Diavola," simply meaning "of the devil" in Italian, is a way of saying subtly spicy. While this does have Calabrian chili paste for a gentle kick, the real depth of flavor comes from the sharp and sweet tomatoes. Dried chickpeas are like a flavor sponge, soaking up the broth's flavor as they cook, but if you are using canned chickpeas instead, don't worry, you can get a very similar result in half the time. — 6 servings · PT5H45M</description>
+      <guid isPermaLink="false">1533e5c2765a7738f95316c25e8dc827fcd2d7a4</guid>
+      <pubDate>Wed, 09 Dec 2026 20:47:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Easy Creamy Ramen (Tantanmen-Style)</title>
+      <link>https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/easy-creamy-ramen-tantanmen-style-69fb6302.html</link>
+      <description>Easy Creamy Ramen (Tantanmen-Style)</description>
+      <guid isPermaLink="false">69fb63025d83def5574823f5b23517b8ddbc0cb3</guid>
+      <pubDate>Wed, 09 Dec 2026 15:30:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stuffed Turkey Leg with Pork and Sage</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/stuffed-turkey-leg-with-pork-and-sage</link>
+      <description>A smaller, easier Christmas roast. Boneless turkey legs rolled around pork, date and sage stuffing, wrapped in bacon and glazed with marmalade. — 6 servings · PT2H20M</description>
+      <guid isPermaLink="false">baebe06f89e96b55673dee1c25876877390e57af</guid>
+      <pubDate>Wed, 09 Dec 2026 05:57:37 +0000</pubDate>
+    </item>
     <item>
       <title>Pull-Apart Olive Bread</title>
       <link>https://justinesnacks.com/pull-apart-olive-bread/</link>
@@ -687,27 +708,6 @@
       <description>These Xinjiang lamb skewers are marinated in soy, onion and sesame oil, then grilled with a cumin, sesame and chilli spice mix. — 4 servings · PT55M</description>
       <guid isPermaLink="false">9c9c4e8da23e5e771cc10f58d8364097b36d64c4</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wonton mee</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wonton-mee</link>
-      <description>This is my quick wonton mee with springy egg noodles, soy-garlic sauce, choy sum, char siu pork and sambal. — 2 servings · PT20M</description>
-      <guid isPermaLink="false">07a7069ff4ad886bbc1256905146953248d144ce</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Whipped feta</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/whipped-feta-dip</link>
-      <description>This whipped feta with yoghurt, lemon and dill is a quick, creamy dip for your cheese board. — 10 servings · PT20M</description>
-      <guid isPermaLink="false">017e49f94478d5bb98ec7df20d3712344e5d60f1</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wedge Salad with Blue Cheese Dressing</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/wedge-salad-with-blue-cheese-dressing</link>
-      <description>This is my cos wedge salad with creamy blue cheese and buttermilk dressing, crispy pancetta and tomatoes—quick and made for steak or BBQ. — 4 servings · PT20M</description>
-      <guid isPermaLink="false">9ba103cc0dc9b4c1f7e7b55e5ac486f3de67b514</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:18 +0000</pubDate>
     </item>
   </channel>
 </rss>

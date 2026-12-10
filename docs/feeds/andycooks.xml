@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:05:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:11:06 +0000</lastBuildDate>
+    <item>
+      <title>Stuffed Turkey Leg with Pork and Sage</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/stuffed-turkey-leg-with-pork-and-sage</link>
+      <description>A smaller, easier Christmas roast. Boneless turkey legs rolled around pork, date and sage stuffing, wrapped in bacon and glazed with marmalade. — 6 servings · PT2H20M</description>
+      <guid isPermaLink="false">baebe06f89e96b55673dee1c25876877390e57af</guid>
+      <pubDate>Wed, 09 Dec 2026 05:57:37 +0000</pubDate>
+    </item>
     <item>
       <title>Chicken Chow Mein</title>
       <link>https://www.andy-cooks.com/blogs/recipes/chicken-chow-mein</link>
@@ -350,13 +357,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/reverse-sear-rib-roast</link>
       <description>This is my reliable reverse-seared rib roast with Dijon, garlic and rosemary crust, cooked low and slow for even, tender beef. — 8 servings · PT29H</description>
       <guid isPermaLink="false">159b81f0f66473548069eb78f405e3cb85dab2f4</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ultimate Roast Potatoes</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/ultimate-roast-potatoes</link>
-      <description>These roast potatoes are parboiled in beef stock, roughed up and cooked in tallow for a deeply savoury flavour and shatteringly crisp crust. — 8 servings · PT1H50M</description>
-      <guid isPermaLink="false">3e353443bf8afa9ac8a6c61e4b3e050a963a5cca</guid>
       <pubDate>Wed, 14 Oct 2026 14:12:10 +0000</pubDate>
     </item>
   </channel>
