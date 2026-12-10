@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:11:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:50:30 +0000</lastBuildDate>
+    <item>
+      <title>Sweet and Spicy Glazed Ham</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/sweet-and-spicy-glazed-ham</link>
+      <description>Sticky, sweet and a little spicy. This Christmas ham is glazed with orange marmalade, allspice, habanero and thyme. Feeds 20 to 30, with leftovers. — 20 servings · PT1H55M</description>
+      <guid isPermaLink="false">5d94bf35444ec6f85945ed0831f99b8774d64264</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lamington Tiramisu</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/lamington-tiramisu</link>
+      <description>Two classic desserts in one trifle. Coffee-iced lamington fingers layered with tiramisu mascarpone cream and dusted with cocoa. — 12 servings · PT48H</description>
+      <guid isPermaLink="false">a00d7e427e5ad9223f907bed02f135d1ed5baccb</guid>
+      <pubDate>Thu, 10 Dec 2026 01:28:31 +0000</pubDate>
+    </item>
     <item>
       <title>Stuffed Turkey Leg with Pork and Sage</title>
       <link>https://www.andy-cooks.com/blogs/recipes/stuffed-turkey-leg-with-pork-and-sage</link>
@@ -344,20 +358,6 @@
       <description>My weekend braised beef cooks low and slow with veg and stock until fall-apart tender, giving you 8–10 portions for midweek meals. — 10 servings · PT4H35M</description>
       <guid isPermaLink="false">bff542b317cc48d78f65a3ad4f3ab9db4ef474b2</guid>
       <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chicken Ragu with Risoni</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/chicken-ragu-risoni</link>
-      <description>This quick chicken ragu with risoni combines browned chicken thighs, tomato sugo, lemon and green olives for an easy weeknight dinner. — 4 servings · PT15M</description>
-      <guid isPermaLink="false">dceed18a87b6974ad373980d7d22f0958831f16c</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reverse Sear Rib Roast (Prime Rib)</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/reverse-sear-rib-roast</link>
-      <description>This is my reliable reverse-seared rib roast with Dijon, garlic and rosemary crust, cooked low and slow for even, tender beef. — 8 servings · PT29H</description>
-      <guid isPermaLink="false">159b81f0f66473548069eb78f405e3cb85dab2f4</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

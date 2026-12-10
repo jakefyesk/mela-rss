@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:11:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:50:30 +0000</lastBuildDate>
+    <item>
+      <title>Sweet and Spicy Glazed Ham</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/sweet-and-spicy-glazed-ham</link>
+      <description>Sticky, sweet and a little spicy. This Christmas ham is glazed with orange marmalade, allspice, habanero and thyme. Feeds 20 to 30, with leftovers. — 20 servings · PT1H55M</description>
+      <guid isPermaLink="false">5d94bf35444ec6f85945ed0831f99b8774d64264</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lamington Tiramisu</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/lamington-tiramisu</link>
+      <description>Two classic desserts in one trifle. Coffee-iced lamington fingers layered with tiramisu mascarpone cream and dusted with cocoa. — 12 servings · PT48H</description>
+      <guid isPermaLink="false">a00d7e427e5ad9223f907bed02f135d1ed5baccb</guid>
+      <pubDate>Thu, 10 Dec 2026 01:28:31 +0000</pubDate>
+    </item>
     <item>
       <title>Chickpeas and Sausage a Diavola</title>
       <link>https://justinesnacks.com/chickpeas-and-sausage-a-diavola/</link>
@@ -694,20 +708,6 @@
       <description>I love these crisp, golden Yorkshire puddings baked in beef tallow—ideal with a Christmas feast and rich gravy. — 8 servings · PT3H40M</description>
       <guid isPermaLink="false">97794e77b9fda769ae0a6cf4a63007be6094c974</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yorkshire bread and butter pudding</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/yorkies-bread-and-butter-pudding</link>
-      <description>This is my Yorkshire bread and butter pudding with torn-up Yorkshires, currants and a creamy buttermilk custard, baked until golden. — 4 servings · PT53M</description>
-      <guid isPermaLink="false">bb4bfe4edccfadbdfd0d72603e9ae031a0af728f</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xinjiang lamb skewers</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/xinjiang-lamb-skewers</link>
-      <description>These Xinjiang lamb skewers are marinated in soy, onion and sesame oil, then grilled with a cumin, sesame and chilli spice mix. — 4 servings · PT55M</description>
-      <guid isPermaLink="false">9c9c4e8da23e5e771cc10f58d8364097b36d64c4</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
