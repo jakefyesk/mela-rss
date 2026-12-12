@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:05:05 +0000</lastBuildDate>
+    <item>
+      <title>Mussels with Marie Rose Sauce</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/mussels-with-marie-rose-sauce</link>
+      <description>A retro prawn cocktail sauce on cold mussels. Steamed in white wine, topped with cucumber, tomato and dill salad and a pinch of gochugaru. — 5 servings · PT35M</description>
+      <guid isPermaLink="false">3682b2b7055994c759a855fb96d85fe4c6e9b956</guid>
+      <pubDate>Fri, 11 Dec 2026 04:51:50 +0000</pubDate>
+    </item>
     <item>
       <title>Sweet and Spicy Glazed Ham</title>
       <link>https://www.andy-cooks.com/blogs/recipes/sweet-and-spicy-glazed-ham</link>
@@ -350,13 +357,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/cowboy-caviar</link>
       <description>This cowboy caviar has charred corn, black beans, avocado, lime and Tajín, served cold with crisp homemade corn chips for scooping. — 8 servings · PT35M</description>
       <guid isPermaLink="false">80b753c44a27316d85c86fed29159f384491b631</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Braised Beef</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/braised-beef</link>
-      <description>My weekend braised beef cooks low and slow with veg and stock until fall-apart tender, giving you 8–10 portions for midweek meals. — 10 servings · PT4H35M</description>
-      <guid isPermaLink="false">bff542b317cc48d78f65a3ad4f3ab9db4ef474b2</guid>
       <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
     </item>
   </channel>

@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:05:05 +0000</lastBuildDate>
+    <item>
+      <title>Mussels with Marie Rose Sauce</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/mussels-with-marie-rose-sauce</link>
+      <description>A retro prawn cocktail sauce on cold mussels. Steamed in white wine, topped with cucumber, tomato and dill salad and a pinch of gochugaru. — 5 servings · PT35M</description>
+      <guid isPermaLink="false">3682b2b7055994c759a855fb96d85fe4c6e9b956</guid>
+      <pubDate>Fri, 11 Dec 2026 04:51:50 +0000</pubDate>
+    </item>
     <item>
       <title>Sweet and Spicy Glazed Ham</title>
       <link>https://www.andy-cooks.com/blogs/recipes/sweet-and-spicy-glazed-ham</link>
@@ -701,13 +708,6 @@
       <description>This is my take on Mexican zarandeado fish tacos: charcoal-grilled flathead with a lime-chilli marinade, pico de gallo and salsa verde. — 6 servings · PT1H10M</description>
       <guid isPermaLink="false">26433dfa3b62e8d319d1b3f8fad248cf1360d0f5</guid>
       <pubDate>Tue, 13 Oct 2026 23:42:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yorkshire puddings</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/yorkshire-puddings</link>
-      <description>I love these crisp, golden Yorkshire puddings baked in beef tallow—ideal with a Christmas feast and rich gravy. — 8 servings · PT3H40M</description>
-      <guid isPermaLink="false">97794e77b9fda769ae0a6cf4a63007be6094c974</guid>
-      <pubDate>Tue, 13 Oct 2026 23:42:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
