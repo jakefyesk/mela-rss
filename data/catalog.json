@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-12T09:03:39.784448+00:00",
+  "generated_at": "2026-12-13T03:44:12.585264+00:00",
   "count": 766,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -32316,9 +32316,9 @@
     "950244179de79bccd240c4b77906460704b0a6fd": {
       "source": "jamieoliver",
       "source_url": "https://www.jamieoliver.com/recipes/christmas/get-ahead-gravy-day/",
-      "attempts": 1,
-      "last_attempt": "2026-12-10T21:48:59.586983+00:00",
-      "next_retry": "2026-12-12T21:48:59.586983+00:00"
+      "attempts": 2,
+      "last_attempt": "2026-12-13T03:44:12.585264+00:00",
+      "next_retry": "2026-12-17T03:44:12.585264+00:00"
     }
   },
   "aliases": {
