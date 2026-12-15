@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-14T11:58:58.517276+00:00",
-  "count": 766,
+  "generated_at": "2026-12-15T09:48:54.350568+00:00",
+  "count": 767,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -2002,7 +2002,7 @@
       "discovered_at": "2026-07-13T17:26:49.966420+00:00",
       "content_hash": "4d3f9674899221b7eea0084a3aa7f8f61100ec5d",
       "last_seen_at": "2026-07-13T17:26:49.966420+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false,
       "content_fingerprint": "220ac173362b82d7b3ee34c3c522a45137452aef"
     },
@@ -31757,6 +31757,48 @@
       "last_seen_at": "2026-12-12T09:03:39.784448+00:00",
       "in_feed": true,
       "backfill": false
+    },
+    "c5bf8308cec3e703ca544544173589fa0fa9e487": {
+      "dedup_key": "c5bf8308cec3e703ca544544173589fa0fa9e487",
+      "source": "jamieoliver",
+      "source_url": "https://www.jamieoliver.com/recipes/pork/pork-taco-party",
+      "page_url": "https://www.jamieoliver.com/recipes/pork/pork-taco-party/",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Pork taco party",
+      "text": "Take the stress out of your festive gatherings with Jamie's 20-minute spiced pork belly tacos with green salsa, creamy beans and a festive slaw. Yum!",
+      "author": "Jamie Oliver",
+      "cuisine": "",
+      "categories": [
+        "Pork",
+        "Salsa",
+        "Beans",
+        "Christmas",
+        "Dinner Party",
+        "New Year party picks",
+        "20-Minute Meals"
+      ],
+      "ingredients": "# SPICED PORK BELLY\n600g higher-welfare boneless pork belly slices\n1 teaspoon each of smoked paprika, ground cinnamon and ground allspice, or 1 heaped tablespoon Louisiana Cajun seasoning\n1 teaspoon ground ancho chilli\n1 tablespoon runny honey\n½ a lime\n½ a bunch of coriander (15g)\n½ a pomegranate\n# GREEN SALSA\n1 x 227g tin of pineapple rings in juice\n1 bunch of coriander (30g)\n2 spring onions\n1 fresh green chilli\n1 green pepper\n1-2 limes\nextra virgin olive oil\n# CREAMY BLACK BEANS\n1 teaspoon cumin seeds\n1 cinnamon stick\noptional: olive oil\n4 spring onions\n2 x 400g tins of black beans\nred wine vinegar\n1 x 150g block of feta cheese\n# FESTIVE SLAW\n¼ of a red cabbage (250g)\n¼ of a white cabbage (250g)\n1 small carrot\n1 eating apple or pear\n2 limes\nextra virgin olive oil\n3 sprigs of mint\noptional: a few walnuts halves\n# TACO STACK\n18 small wheat tortillas\n½ a clementine\na few sprigs of thyme",
+      "instructions": "SPICED PORK BELLY: Lay the pork belly slices out to one side of a large piece of greaseproof paper, fold it over to cover, then bash with your fist or the bottom of a pan to flatten (aim for just under 1cm thick) and tenderise.\nPlace a large frying pan over a medium-high heat, drizzle in 1 tablespoon of olive oil, then add the pork and cook for 15 minutes, or until beautifully golden and crisp, turning regularly.\nGREEN SALSA: Tip the pineapple (juice and all) into a blender, then tear in the top leafy half of the coriander, reserving the stalks (for the Creamy black beans).\nTrim and tear in the spring onions and chilli, deseed and tear in the pepper, then halve and squeeze in the lime juice.\nSeason with a pinch of sea salt, then blitz to your desired consistency.\nTaste and tweak with more lime juice or seasoning, if needed, then tip into a nice serving bowl, drizzling with 1 tablespoon of extra virgin olive oil to finish.\nCREAMY BLACK BEANS: Place the cumin seeds and cinnamon in a large pan on a high heat and toast for 30 seconds, then pour over a little fat from the pork pan.\nTrim, roughly chop and add the spring onions, then fry for 1 minute, then pour in the beans (juice and all). Season with a pinch of sea salt and black pepper, then add 1 teaspoon of vinegar.\nLeave to blip and bubble away for 5 minutes, or until thickened and reduced, stirring occasionally and mashing slightly with a fork as you go for a creamy, silky texture.\nCrumble the feta into a small bowl.\nSPICED PORK BELLY: When the 15 minutes are up, sprinkle over your chosen spice mix, plus the ancho chilli, then season with sea salt and black pepper, turning the slices to coat and cook for a further 3 minutes.\nCREAMY BLACK BEANS: Finely chop and stir through the reserved coriander stalks, then transfer to a nice serving bowl.\nTACO STACK: Stack up the tacos, then place in the centre of a clean tea towel.\nPlace the clementine half on top, followed by the thyme, then fold over the tea towel to enclose the stack.\nFESTIVE SLAW: Place a box grater in the centre of a large serving platter, then grate the cabbages, carrot and apple or pear (discarding the stalks and core).\nSqueeze over the lime juice, season with sea salt and black pepper, and drizzle over 1 tablespoon of extra virgin olive oil.\nPick and tear over the mint, then toss together.\nTaste and check the seasoning, then crumble over a few walnuts (if using) to finish.\nSPICED PORK BELLY: Add the honey to the pan with a squeeze of lime juice, tossing to coat and scraping up all the sticky bits from the bottom of the pan.\nMeanwhile, pick the coriander leaves into a small bowl. Holding the pomegranate half cut-side down, bash the back of it with a spoon so all the seeds come tumbling out into a small serving bowl.\nTACO STACK: Splash the tea towel generously with cold water, then microwave on full power for 2½ minutes, ready to take to the table right at the last minute.\nSPICED PORK BELLY: When the pork is looking beautifully sticky and gnarly, remove to a board and clank up into small pieces. Take to the table with the coriander leaves, pomegranate seeds, Creamy black beans and feta, Green salsa, Festive slaw and Taco stack and get everyone to build their own tacos.",
+      "notes": "",
+      "nutrition": "Calories: 755 calories\nProtein: 44.2 g\nCarbs: 52.3 g\nFat: 39.3 g\nFiber: 13.9 g\nSugar: 16.3 g\nSodium: 3.3 g",
+      "yield_": "6 servings",
+      "prep_time": "",
+      "cook_time": "PT20M",
+      "total_time": "PT20M",
+      "prep_minutes": null,
+      "cook_minutes": 20,
+      "total_minutes": 20,
+      "image_url": "https://cdn.sanity.io/images/cq7w2e71/production/15de02270d9badfd15c1cd606746403ad329c2e6-2000x1334.jpg",
+      "local_image": "",
+      "published_at": "2026-08-13T00:00:00+00:00",
+      "discovered_at": "2026-12-15T09:48:54.350568+00:00",
+      "content_hash": "518c18aaea7139ccea2df95ab7cc4c281725c92e",
+      "content_fingerprint": "838b4ca0a5c10d43a421933de81b46bab6080863",
+      "last_seen_at": "2026-12-15T09:48:54.350568+00:00",
+      "in_feed": true,
+      "backfill": false
     }
   },
   "failures": {
@@ -31840,135 +31882,135 @@
     "270b361ad6846ecbe941ba8d06debc0e4ca0ef0b": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/want-moist-fluffy-pancakes-dont-use-butter",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "7ae9ecd4adcc61b7e2c78f65aed83aa69a4ba82c": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/creamy-mac-amp-cheese-template-w-any-cheeses",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "acd16ba7f79321c410cbdc6960dd298d9a116e1f": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/double-decker-taco-discontinued-taco-bell",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "b97819a2a162f3e24df7c680817c9e51930ef38b": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/chicken-amp-tortilla-strip-salad",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "69918628eb101e9250e58393528160e26c2ca545": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/braised-beef-quesadilla",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "29bb3c3376d7084861270c03512678b4b9dd92cb": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/gordon-ramseys-viral-burger-fixed",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "e386362340474abd4f3f947c43acc39189d90da9": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/caesar-salad-amp-protein-freezer-meal-prep",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "f35b16086052524ed6fa807f4397f62d3f87bad8": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/japanese-beef-sandwich-amp-freezer-braised-meat-meal-prep",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "c4857db41da9fd68eeae0bd9d6d1204ae5ecc361": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/jambon-buerre-french-ham-amp-butter-sandwich",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "2c74bd5321163ad1b15e1ae4cf638947b08139f3": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/baguette-pizza",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "7797b51c746b9a9e5978d5dcacbb876e17da08c7": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/french-tacos",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "96961f1d0e03ba37d6934bf6b86a41bbb8b41a55": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/herb-lemon-garlic-yogurt-sauce",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "8041bc94ac1db5cb2d02ad9c628ee1537f61d79f": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/thai-basil-chicken-stir-fry",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "c123d6587c6804027ee17ef204dd95b4ce44526c": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/crunchy-chicken-quesadilla",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "3dde2cfc5ec1bef57a7d5d9e3d65c40759d41928": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/mexican-inspired-bento-box-lunch",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "72b23ae23f8644b7b36c924e770bb4abdf0b2d86": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/chicken-shishito-stir-fry",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "46f69b6bdc3ce97b8955b92a93c14740e038d2aa": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/crispy-garlic-rosemary-pasta-with-any-braised-meat",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "2746446974ac26eede01f99bffb12bc194147b7f": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/chicken-flatbread-wrap",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "d3fde19e8fb332a2a6073739dbe8ce7d7621aecf": {
       "source": "ethanchlebowski",
       "source_url": "https://www.ethanchlebowski.com/cooking-techniques-recipes/crispy-chicken-thighs-with-roasted-sweet-potatoes",
-      "attempts": 8,
-      "last_attempt": "2026-11-14T21:53:25.261352+00:00",
-      "next_retry": "2026-12-14T21:53:25.261352+00:00"
+      "attempts": 9,
+      "last_attempt": "2026-12-15T09:48:54.350568+00:00",
+      "next_retry": "2027-01-14T09:48:54.350568+00:00"
     },
     "d9c00638d3d69944a2c9752c401e1eb6235d7aa1": {
       "source": "jamieoliver",
