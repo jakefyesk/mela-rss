@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-16T05:29:17.739632+00:00",
-  "count": 773,
+  "generated_at": "2026-12-16T16:36:47.297730+00:00",
+  "count": 774,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -32049,7 +32049,7 @@
     "89b352b54d4d682c324895e030b65f57341e2cc9": {
       "dedup_key": "89b352b54d4d682c324895e030b65f57341e2cc9",
       "source": "justinesnacks",
-      "source_url": "https://justinesnacks.com/cheddar-scallion-cauliflower-soup",
+      "source_url": "https://justinesnacks.com/cheddar-scallion-cauliflower-soup/",
       "page_url": "https://justinesnacks.com/cheddar-scallion-cauliflower-soup/",
       "mode": "link_through",
       "category": "recipe",
@@ -32087,6 +32087,56 @@
       "content_fingerprint": "045623e3f7503a10040ff8c6922d5159b5a91be9",
       "last_seen_at": "2026-12-16T05:29:17.739632+00:00",
       "in_feed": true,
+      "backfill": false
+    },
+    "397fbfb9fae9e3c757103ce51a5bc2e61e97bbe6": {
+      "dedup_key": "397fbfb9fae9e3c757103ce51a5bc2e61e97bbe6",
+      "source": "andycooks",
+      "source_url": "https://www.andy-cooks.com/blogs/recipes/oliebollen",
+      "page_url": "https://www.andy-cooks.com/blogs/recipes/oliebollen",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Oliebollen",
+      "text": "This is my Oma’s Dutch oliebollen, filled with apple, currants and raisins, fried until crisp and dusted heavily with icing sugar.",
+      "author": "Andy Hearnden",
+      "cuisine": "Dutch",
+      "categories": [
+        "Dessert",
+        "Oliebollen",
+        "Dutch",
+        "Fritters",
+        "Fried",
+        "Apple",
+        "Sweet",
+        "Holidays",
+        "oliebollen recipe",
+        "Dutch oliebollen",
+        "Dutch doughnuts",
+        "New Year's Eve doughnuts",
+        "apple raisin fritters",
+        "oliebollen with currants",
+        "fried dough balls"
+      ],
+      "ingredients": "14g dried yeast\n125ml warm water\n60g caster sugar\n450g flour\nPinch salt\n250ml milk\n2 eggs\n100g currants\n100g raisins\n1 granny smith apple, diced\nIcing sugar for dusting\nOil for frying (I use canola)",
+      "instructions": "Place the yeast into the warm water, stir and set aside.\nIn a large mixing bowl add the sugar, flour, and salt and…\nIn a large mixing bowl add the sugar, flour, and salt and mix.\nCreate a well in the centre and add the milk, beaten eggs…\nCreate a well in the centre and add the milk, beaten eggs and water yeast mixture.\nStarting from the centre and working your way out, mix the batter.\nMix through the currants, raisins and apple.\nLeave the mixed dough in a bowl big enough for it to…\nLeave the mixed dough in a bowl big enough for it to double, cover it with plastic wrap and set aside for 1 hour.\nIn a large pot 2/3 full with oil, heat until it reaches…\nIn a large pot 2/3 full with oil, heat until it reaches 160c.\nUsing 2 spoons, place in golf ball size pieces of the dough…\nUsing 2 spoons, place in golf ball size pieces of the dough in batches of 5-6 and cook until golden brown - around 5-6 minutes.\nRemove from the oil and leave on a wire rack to drain.\nDust HEAVY with icing sugar and enjoy!",
+      "notes": "",
+      "nutrition": "Calories: 526 calories\nProtein: 9.8g\nCarbs: 80g\nFat: 19g\nFiber: 3.4g\nSugar: 32g\nSodium: 40mg",
+      "yield_": "8 servings",
+      "prep_time": "PT1H30M",
+      "cook_time": "PT20M",
+      "total_time": "PT1H50M",
+      "prep_minutes": 90,
+      "cook_minutes": 20,
+      "total_minutes": 110,
+      "image_url": "https://www.andy-cooks.com/cdn/shop/files/20230423230112-35_oliebollen_03.jpg?crop=center&height=1200&v=1791155947&width=1200",
+      "local_image": "",
+      "published_at": "2023-04-23T23:00:59+00:00",
+      "discovered_at": "2026-12-16T16:36:47.297730+00:00",
+      "content_hash": "4f2d196ad65c2d9dbc0757a6ffc087734eb9a6d3",
+      "content_fingerprint": "1207c46f720f3003acedf6fd1fc5893ccbd1c823",
+      "last_seen_at": "2026-12-16T16:36:47.297730+00:00",
+      "in_feed": false,
       "backfill": false
     }
   },
@@ -32633,9 +32683,9 @@
     "bc7e1edf35988446544ddd1589014185786905c4": {
       "source": "jamieoliver",
       "source_url": "https://www.jamieoliver.com/recipes/christmas/",
-      "attempts": 4,
-      "last_attempt": "2026-11-30T05:43:53.579092+00:00",
-      "next_retry": "2026-12-16T05:43:53.579092+00:00"
+      "attempts": 5,
+      "last_attempt": "2026-12-16T16:36:47.297730+00:00",
+      "next_retry": "2027-01-15T16:36:47.297730+00:00"
     },
     "c2288910bd16a17db686f2b8f1d5429ae2f4e1f5": {
       "source": "andycooks",
