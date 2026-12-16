@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:30:56 +0000</lastBuildDate>
+    <item>
+      <title>Salt and Vinegar Hasselback Potato</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/salt-and-vinegar-hasselback-potato</link>
+      <description>Love salt and vinegar chips? These hasselback potatoes are simmered in vinegar and salt, then roasted until crispy. A side that's a bit different. — 4 servings · PT1H40M</description>
+      <guid isPermaLink="false">236693816a151883ab4a4cf13b5d939c879e2d08</guid>
+      <pubDate>Tue, 15 Dec 2026 03:25:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuban Mojo Pulled Pork</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/cuban-mojo-pulled-pork</link>
+      <description>Garlic, orange, lime and cumin. This Cuban mojo pulled pork marinates overnight, then slow cooks until it falls apart. Great in tacos or cubanos. — 10 servings · PT28H30M</description>
+      <guid isPermaLink="false">bfa066be178dded1d80d815ebde9696e1af8696f</guid>
+      <pubDate>Tue, 15 Dec 2026 03:24:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smoked Cheddar and Spring Onion Cornbread</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/smoked-cheddar-and-spring-onion-cornbread</link>
+      <description>Smoky, cheesy and a little nutty. This cornbread has smoked cheddar, brown butter and spring onion, baked in cast iron for a crispy edge. — 10 servings · PT1H5M</description>
+      <guid isPermaLink="false">46894dc1e8330d104e76be7b303fdf73c850b9b6</guid>
+      <pubDate>Tue, 15 Dec 2026 03:24:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Roast Carrot and Freekah Salad</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/roast-carrot-and-freekah-salad</link>
+      <description>A cheap, easy salad that travels well. Honey and cumin roast carrots, nutty freekeh and a dill yoghurt dressing. Serve it warm or cold. — 6 servings · PT1H30M</description>
+      <guid isPermaLink="false">5973bbdf59fb1427a12467eb4bd6bf817fb72389</guid>
+      <pubDate>Tue, 15 Dec 2026 00:20:49 +0000</pubDate>
+    </item>
     <item>
       <title>Mussels with Marie Rose Sauce</title>
       <link>https://www.andy-cooks.com/blogs/recipes/mussels-with-marie-rose-sauce</link>
@@ -330,34 +358,6 @@
       <description>This is my Nigerian-style Jollof rice, slow-cooked with tomatoes, capsicum, Scotch bonnet chillies and spices for deep, fragrant flavour. — 4 servings · PT1H30M</description>
       <guid isPermaLink="false">3d8471e82b807ef07b19a2a3820040d046ee0bf7</guid>
       <pubDate>Wed, 14 Oct 2026 14:12:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pico de Gallo</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/pico-de-gallo</link>
-      <description>This is my five-minute pico de gallo with tomato, onion, jalapeño, coriander and lime—fresh, bright and great with tacos or corn chips. — 1.5 cups · PT5M</description>
-      <guid isPermaLink="false">182dddfde388ccfd1bd810a69c02059e5de33e8e</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lemon, Olive and Oregano Focaccia</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/lemon-olive-and-oregano-focaccia</link>
-      <description>This focaccia is light and airy with a crispy base, preserved lemon, Sicilian olives and fresh oregano, baked in a cast iron pan. — 8 servings · PT4H30M</description>
-      <guid isPermaLink="false">28e762939acbb4a2b8ad1fab7da46cb9d7d58da4</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Baked Eggs</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/baked-eggs</link>
-      <description>My baked eggs with chorizo, chilli and homemade sugo bake in 10–12 minutes, then get served with toasted focaccia for dipping. — 4 servings · PT30M</description>
-      <guid isPermaLink="false">6295211cb06f5258ffb96ba844b62c594d90e576</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cowboy Caviar</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/cowboy-caviar</link>
-      <description>This cowboy caviar has charred corn, black beans, avocado, lime and Tajín, served cold with crisp homemade corn chips for scooping. — 8 servings · PT35M</description>
-      <guid isPermaLink="false">80b753c44a27316d85c86fed29159f384491b631</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
