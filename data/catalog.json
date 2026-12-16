@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-16T16:36:47.297730+00:00",
-  "count": 774,
+  "generated_at": "2026-12-16T23:42:47.540079+00:00",
+  "count": 775,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -32136,6 +32136,46 @@
       "content_hash": "4f2d196ad65c2d9dbc0757a6ffc087734eb9a6d3",
       "content_fingerprint": "1207c46f720f3003acedf6fd1fc5893ccbd1c823",
       "last_seen_at": "2026-12-16T16:36:47.297730+00:00",
+      "in_feed": false,
+      "backfill": false
+    },
+    "4b22f07599433ba7b535c404ea3bb94d3454b370": {
+      "dedup_key": "4b22f07599433ba7b535c404ea3bb94d3454b370",
+      "source": "jamieoliver",
+      "source_url": "https://www.jamieoliver.com/recipes/desserts/chocolate-tiramisu",
+      "page_url": "https://www.jamieoliver.com/recipes/desserts/chocolate-tiramisu",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Chocolate tiramisù",
+      "text": "If you want a fast way to enjoy tiramisù then Jamie has got your back. Try his chocolate version; it's gluten-free, full of chocolate and totally delicious.",
+      "author": "Jamie Oliver",
+      "cuisine": "",
+      "categories": [
+        "Chocolate",
+        "Cake",
+        "Dessert",
+        "Gluten-free",
+        "Entertaining"
+      ],
+      "ingredients": "1 x Decadent chocolate cake\n150ml strong coffee\n50ml Cointreau\n500g ricotta cheese\n500g mascarpone cheese\n2 teaspoons vanilla bean paste\n2 tablespoons golden caster sugar\n½ an orange\ncocoa powder, for dusting",
+      "instructions": "Make the Decadent chocolate cake and bake directly in a greased 25cm x 30cm roasting tray at 180°C for 15 minutes exactly – until just springy to the touch and gooey in the middle.\nStab the sponge a few times with a skewer or sharp knife, evenly pour over the coffee and Cointreau, then leave to cool.\nIn a large bowl, mix the ricotta, mascarpone, vanilla paste and sugar, whisking until silky smooth, then spread over the soaked cake. Get creative with the side of a spatula or cake slice to make a fun pattern on the top.\nFinely grate over the orange zest, top with a dusting of cocoa powder, and you’re ready to serve. If you want to go extra indulgent, add a grating or scraping of dark chocolate instead of the cocoa.",
+      "notes": "",
+      "nutrition": "Calories: 434 calories\nProtein: 9.3 g\nCarbs: 29.3 g\nFat: 31.3 g\nFiber: 0.7 g\nSugar: 28.9 g\nSodium: 0.3 g",
+      "yield_": "16 servings",
+      "prep_time": "",
+      "cook_time": "",
+      "total_time": "",
+      "prep_minutes": null,
+      "cook_minutes": null,
+      "total_minutes": null,
+      "image_url": "https://asset.jamieoliver.com/images/cq7w2e71/production/0ea2a4f3c3912148e94e422c89620bbefbe0411c-958x1280.jpg/160334082.webp?rect=0,161,958,958&w=1200&h=1200&fm=webp&q=75&fit=crop&auto=format",
+      "local_image": "",
+      "published_at": "2024-10-03T00:00:00+00:00",
+      "discovered_at": "2026-12-16T23:42:47.540079+00:00",
+      "content_hash": "c4db08c21dd2bd67488c0049d695b3ee48a4f225",
+      "content_fingerprint": "7eee7a3458a6584485d7d46f8c582fca56a6bd78",
+      "last_seen_at": "2026-12-16T23:42:47.540079+00:00",
       "in_feed": false,
       "backfill": false
     }
