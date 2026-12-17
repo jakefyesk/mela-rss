@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17T12:14:03.516949+00:00",
-  "count": 775,
+  "generated_at": "2026-12-17T21:42:40.411793+00:00",
+  "count": 776,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -21421,7 +21421,7 @@
       "content_hash": "a8eb9283e3d68d30ed74ef891c759ddd9ee15b1c",
       "content_fingerprint": "9e4b15a1fa33e3a035540e061bb7caeb1a1605b9",
       "last_seen_at": "2026-10-14T11:00:10.520820+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "f97052c67bffb94154eece5253422f99e99d4590": {
@@ -32177,6 +32177,43 @@
       "content_fingerprint": "7eee7a3458a6584485d7d46f8c582fca56a6bd78",
       "last_seen_at": "2026-12-16T23:42:47.540079+00:00",
       "in_feed": false,
+      "backfill": false
+    },
+    "e0baba85ffedb72fe293c524d76d683dc28f8b42": {
+      "dedup_key": "e0baba85ffedb72fe293c524d76d683dc28f8b42",
+      "source": "joshuaweissman",
+      "source_url": "https://www.joshuaweissman.com/recipes/ultimate-shepherds-pie-recipe",
+      "page_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/the-ultimate-shepherd-s-pie-e0baba85.html",
+      "mode": "rehost",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "The Ultimate Shepherd's Pie",
+      "text": "",
+      "author": "Joshua Weissman",
+      "cuisine": "",
+      "categories": [
+        "The Ultimate Shepherd's Pie",
+        "Chef Joshua Weissman recipe"
+      ],
+      "ingredients": "2 tbsp (20g) tallow or neutral oil\n1 1/2 lbs (680g) boneless beef short ribs, well marbled\n2-2.5 lbs (0.9-1.13 kg) large, bone-in lamb shanks\nKosher salt, to taste\nFreshly ground black pepper, to taste\n1 yellow onion, roughly chopped\n2 celery ribs, roughly chopped\n2 large carrots, cleaned but peel still on, roughly chopped\n2 tbsp (30g) tomato paste\n1 tbsp (6g) mushroom powder (optional), such as shiitake, crimini or porcini (made by grinding dried mushrooms in spice grinder until a fine powder)\n1 tbsp (15ml) Worcestershire sauce\n1 bottle (750ml) dry red wine, such as Cabernet Sauvignon\n2 cups (480ml) beef stock, divided *See “For The Braise”, Step 8*\n1 bay leaf\n2 sprigs rosemary\n3 1/2 lbs (1.5kg) yukon gold potatoes, cleaned\n½ cup (118ml) whole milk\n1 stick (113g) unsalted butter\nKosher salt, to taste\n1 cup (95g) freshly grated Parmigiano Reggiano\nBraise\n1 tbsp (10g) tallow or neutral oil\n3 shallots, finely diced\n2 carrots, peeled and finely diced\nKosher salt, to taste\n⅔ cup (95g) frozen peas",
+      "instructions": "Preheat the oven to 325℉ (163℃).\nHeat a large 7-8 quart (6.6-7.5L) Dutch oven or heavy bottomed pot over medium-high heat and add the tallow or neutral oil.\nSeason the short ribs and lamb shanks generously on all sides with salt and pepper.\nWhen the tallow is fully melted and just beginning to smoke, add the short ribs in an even layer in the bottom of the pan and sear on all sides until deeply browned, about 8-10 minutes. Remove to a cooling rack lined sheet tray and repeat with the lamb shanks.\nOnce the lamb shanks are seared and removed from the pot add in the onion, celery and carrot. Stir to combine and season with salt. Lower the heat to medium and cook for about 1-2 minutes or until the vegetables just begin to soften.\nAdd in the tomato paste and stir it constantly for about 2-3 minutes to coat the paste all over the vegetables as well as caramelize it slightly until the paste turns a slightly darker red color. Stir in the mushroom powder, if using, and let that toast for about 20-30 seconds or until fragrant.\nDeglaze the pan with the Worcestershire sauce and red wine. Increase the heat back up to medium-high and scrape the bottom and sides of the pan to release any of the fond. Bring the liquid to a boil and then immediately turn the heat down to low and reduce the sauce for 5 minutes to burn off the alcohol and concentrate the wine flavor.\nAdd in 1 cup (240 ml) of beef stock, stir to combine and bring the mixture back up to a boil over medium-high heat. As soon as the liquid boils, lower the heat back to a simmer, and add in the seared short ribs and lamb shanks along with the bay leaf and rosemary sprigs. Make sure the liquid comes about ¾ of the way up the sides of the meat. If it doesn’t, add anywhere from ½-1 cup more beef stock. Once the liquid amount is correct, bring the mixture back to a simmer, cover the pot and place in the preheated oven. Braise for 2 ½ - 3 hours or until the meat is completely fork tender. Remove from the oven and let cool at room temperature while you make the mashed potato topping.\nPreheat the oven to 400℉ (204℃).\nPlace the potatoes on a sheet tray and bake for 1 hour or until a paring knife inserted comes out with no resistance. Remove from the oven and let cool slightly.\nIn a small saucepot over medium heat, add the milk and butter and heat until the butter melts and the mixture just begins to simmer.\nOnce the potatoes are cooled enough to handle, use your hands to pull the skin off, or cut the potatoes in half and scoop the flesh out with a spoon, discarding the skins. Place the flesh of the potatoes into a ricer and rice them all into a medium bowl.\nAdd about a third of the steamy milk and butter mixture and fold the liquid into the riced potatoes until evenly combined. Season with salt and then repeat these steps until all of the milk and melted butter is incorporated and the potatoes are smooth and creamy but still thick. Fold in the grated parm and season with more salt to taste, if needed. Set aside.\nPreheat the oven to 400℉ (204℃).\nRemove the beef and lamb from the braising liquid and remove the lamb bone. Reserve the lamb bones for garnish, if you’d like. Roughly shred the meat and set aside.\nStrain out the vegetables and herbs through a fine mesh strainer and then return the strained braising liquid to the Dutch oven. Bring the liquid to a boil over medium-high heat and reduce the sauce until thickened to nappe, which means the liquid will coat the back of a spoon without running off and you can run your finger through the liquid and a line will be left in that space. This process takes about 8-10 minutes.\nIn a large saute pan over medium-high heat, add the tallow and allow to melt. Once just beginning to smoke, add the shallots, carrots and peas. Season with salt and cook, stirring often, until lightly softened, about 2 minutes.\nStir in the shredded meat and pour the reduced braising liquid over the top, making sure everything is evenly incorporated.\nPlace the mixture in a 3 qt (2.8L) oval baking dish, spreading it out into an even layer. Add a lamb shank bone to the center of the mixture, sticking out vertically from the center.\nPlace the cooled mashed potatoes into a piping bag fitted with a large star tip and pipe the potatoes in even rows over the top of the pie. Dot the mashed potatoes decoratively around the edges of the baking dish and then bake the Shepherd's Pie for about 20-25 minutes or until the top of the potatoes have browned and the edges are bubbling.",
+      "notes": "",
+      "nutrition": "",
+      "yield_": "",
+      "prep_time": "",
+      "cook_time": "",
+      "total_time": "",
+      "prep_minutes": null,
+      "cook_minutes": null,
+      "total_minutes": null,
+      "image_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/img/the-ultimate-shepherd-s-pie-e0baba85.jpg",
+      "local_image": "recipes/joshuaweissman/img/the-ultimate-shepherd-s-pie-e0baba85.jpg",
+      "published_at": "2026-12-17T15:30:01.357000+00:00",
+      "discovered_at": "2026-12-17T21:42:40.411793+00:00",
+      "content_hash": "c724a9b76e4be323b28b1f06d45397aefea0abf5",
+      "content_fingerprint": "fe394d7fb4b7e0c13a9fb9f52a5b1f6f52e7b1a4",
+      "last_seen_at": "2026-12-17T21:42:40.411793+00:00",
+      "in_feed": true,
       "backfill": false
     }
   },

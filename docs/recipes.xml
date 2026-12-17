@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:15:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:44:09 +0000</lastBuildDate>
+    <item>
+      <title>The Ultimate Shepherd's Pie</title>
+      <link>https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/the-ultimate-shepherd-s-pie-e0baba85.html</link>
+      <description>The Ultimate Shepherd's Pie</description>
+      <guid isPermaLink="false">e0baba85ffedb72fe293c524d76d683dc28f8b42</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:01 +0000</pubDate>
+    </item>
     <item>
       <title>Cheddar Scallion Cauliflower Soup</title>
       <link>https://justinesnacks.com/cheddar-scallion-cauliflower-soup/</link>
@@ -700,13 +707,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/grilled-chicken-sun-dried-tomato-pasta-salad</link>
       <description>This is my quick grilled chicken pasta salad with orecchiette, zucchini and smoky sun-dried tomato pesto. — 4 servings · PT30M</description>
       <guid isPermaLink="false">ad991365b648e128e1e63bc475267f78dc81cee9</guid>
-      <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>South Indian Egg Curry</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/south-indian-egg-curry</link>
-      <description>This is my Keralan-style egg curry with golden fried eggs, coconut milk, curry leaves and warm spices, served with rice. — 4 servings · PT1H</description>
-      <guid isPermaLink="false">fce4968d89ec83ffc71d454b1e1ff2aed2d133fd</guid>
       <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
     </item>
   </channel>
