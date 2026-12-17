@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Cooking (mela-rss)</title>
+    <link>https://jakefyesk.github.io/mela-rss</link>
+    <description>Auto-curated recipes from Cooking (mela-rss), ready to import into Mela.</description>
+    <atom:link href="https://jakefyesk.github.io/mela-rss/feeds/cooking.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>mela-rss</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 17 Dec 2026 07:22:20 +0000</lastBuildDate>
+    <item>
+      <title>Thai Red Curry with Pumpkin &amp; Chicken (Gaeng Phed Gai Fak Thong)</title>
+      <link>https://jakefyesk.github.io/mela-rss/recipes/cooking/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.html</link>
+      <description>Rich, sweet-savoury red curry with kabocha pumpkin, chicken thigh and Thai basil. The pumpkin softens into the coconut sauce. Adapted from Pailin Chongchitnant (Hot Thai Kitchen). — 3–4 servings · PT40M</description>
+      <guid isPermaLink="false">e872bfbc71aa98e05fcbdd53f77c9c714cd9d2ff</guid>
+      <category>Cooking</category>
+      <category>Thai</category>
+      <category>Curry</category>
+      <category>Main</category>
+      <pubDate>Thu, 17 Dec 2026 07:20:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thai Breakfast Rice Soup with Shrimp (Khao Tom Goong)</title>
+      <link>https://jakefyesk.github.io/mela-rss/recipes/cooking/thai-breakfast-rice-soup-with-shrimp-khao-tom-goong-d6c844e5.html</link>
+      <description>The classic Thai breakfast: jasmine rice in a light, peppery garlic-cilantro broth. Brightened at the table with lime and chili vinegar for the fresh, acidic finish. Base recipe adapted from Pailin Chongchitnant (Hot Thai Kitchen). — 4 servings · PT45M</description>
+      <guid isPermaLink="false">d6c844e5687140996f71c93c98e9ed57ea352812</guid>
+      <category>Cooking</category>
+      <category>Thai</category>
+      <category>Breakfast</category>
+      <category>Soup</category>
+      <pubDate>Thu, 17 Dec 2026 07:20:45 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
