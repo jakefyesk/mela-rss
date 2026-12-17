@@ -36,6 +36,7 @@
       {% if recipe.yield_ %} · {{ recipe.yield_ }}{% endif %}
       {% if recipe.total_time %} · {{ recipe.total_time_human }}{% endif %}
     </p>
+    {% if download_url %}<p><a href="{{ download_url }}" download>⬇︎ Open in Mela (.melarecipe)</a></p>{% endif %}
     {% if recipe.image_url %}<img src="{{ recipe.image_url }}" alt="{{ recipe.title }}">{% endif %}
     {% if recipe.text %}<p>{{ recipe.text }}</p>{% endif %}
 

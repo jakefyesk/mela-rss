@@ -99,6 +99,24 @@ pipeline as finntonry — see below). Each has a seed file under `sources/`.
 Add a source by editing `sources.yaml` — usually no code needed. Add a cocktail
 by pasting an Instagram caption into that source's seed file (see below).
 
+### Cooking (recipes written in the Claude "Cooking" project)
+
+Drop Mela's own `.melarecipe` JSON files into [`sources/cooking/`](sources/cooking)
+and push. Each build turns every file into a rehosted JSON-LD page plus a
+downloadable copy of the `.melarecipe`, and lists it in its own feed:
+
+```
+https://<owner>.github.io/mela-rss/feeds/cooking.xml   # just these recipes
+```
+
+They also appear in `recipes.xml`, tagged with a **Cooking** category chip in
+Mela. Files are re-read every build, so editing one republishes its page; the
+feed `<guid>` comes from the file's Mela `id`, so keep that stable (a UUID).
+Mela itself never re-imports a feed item it already saved, so to pull an edit
+into the app, open the page's **Open in Mela** link (the `.melarecipe`).
+Times may be free text (`"1 hr 20 min"`) or ISO-8601; an optional non-Mela
+`imageUrl` key is self-hosted when `images` is empty.
+
 ### MindLink (recipes you saved yourself)
 
 [MindLink](https://github.com/jakefyesk/MindLink) is a private "save anything"

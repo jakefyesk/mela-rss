@@ -12,6 +12,8 @@ whole build.
 from __future__ import annotations
 
 import argparse
+import base64
+import json
 import logging
 import os
 from datetime import datetime, timezone
@@ -114,6 +116,11 @@ def _process_source(
         and not catalog.is_suppressed(make_dedup_key(cfg.name, r), now)
     ]
     to_process = new_refs[:cap]
+    if getattr(adapter, "refresh_known", False):
+        # Local, editable sources (a folder of .melarecipe files) re-read every
+        # known file too, so an edit republishes its page. No network cost.
+        known = [r for r in refs if catalog.has(make_dedup_key(cfg.name, r)) and r not in new_refs]
+        to_process = to_process + known
     log.info(
         "[%s] discovered=%d new=%d processing=%d", cfg.name, len(refs), len(new_refs), len(to_process)
     )
@@ -221,11 +228,35 @@ def _finalize_rehost(cfg, adapter, recipe: Recipe, http, docs_dir: Path, base_ur
     else:
         emit_jsonld, full_jsonld = is_confident, True
 
-    html = rehost.render_recipe_page(recipe, emit_jsonld=emit_jsonld, full_jsonld=full_jsonld)
+    download_url = _write_melarecipe(adapter, recipe, docs_dir, base_url, relpath)
+    html = rehost.render_recipe_page(
+        recipe, emit_jsonld=emit_jsonld, full_jsonld=full_jsonld, download_url=download_url
+    )
     page_path = docs_dir / relpath
     page_path.parent.mkdir(parents=True, exist_ok=True)
     page_path.write_text(html, encoding="utf-8")
     recipe.page_url = f"{base_url}/{relpath}"
+
+
+def _write_melarecipe(adapter, recipe: Recipe, docs_dir: Path, base_url: str, relpath: str) -> str:
+    """For sources that start from Mela's own files (melarecipe_dir), publish the
+    .melarecipe beside the page so it can be opened straight into Mela from
+    Safari/Files. The self-hosted image is embedded when the file had none.
+    Returns its URL, or "" for every other source."""
+    raw = getattr(adapter, "raw", {}).get(recipe.dedup_key)
+    if raw is None:
+        return ""
+    data = {k: v for k, v in raw.items() if k != "imageUrl"}
+    data["id"] = str(raw.get("id") or recipe.dedup_key)
+    if not data.get("images") and recipe.local_image:
+        img = docs_dir / recipe.local_image
+        if img.is_file():
+            data["images"] = [base64.b64encode(img.read_bytes()).decode("ascii")]
+    rel = str(Path(relpath).with_suffix(".melarecipe"))
+    out = docs_dir / rel
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    return f"{base_url}/{rel}"
 
 
 def _write_feeds(configs, catalog: Catalog, docs_dir: Path, base_url: str) -> set[str]:

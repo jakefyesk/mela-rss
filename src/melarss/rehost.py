@@ -139,7 +139,10 @@ def _escape_for_script(json_str: str) -> str:
 
 
 def render_recipe_page(
-    recipe: Recipe, emit_jsonld: bool = True, full_jsonld: bool = True
+    recipe: Recipe,
+    emit_jsonld: bool = True,
+    full_jsonld: bool = True,
+    download_url: str = "",
 ) -> str:
     jsonld = ""
     if emit_jsonld:
@@ -154,4 +157,5 @@ def render_recipe_page(
         jsonld=jsonld,
         ingredient_lines=ingredient_lines(recipe.ingredients),
         steps=instruction_steps(recipe.instructions),
+        download_url=download_url,
     )
