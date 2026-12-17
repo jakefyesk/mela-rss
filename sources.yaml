@@ -18,6 +18,18 @@ defaults:
   request_delay_seconds: 2.0
 
 sources:
+  # --- COOKING (recipes written in Jake's "Cooking" Claude project) -------
+  # Drop Mela .melarecipe JSON files into sources/cooking/ and push. Every build
+  # rehosts each one (JSON-LD page + a downloadable .melarecipe) and lists it in
+  # feeds/cooking.xml and recipes.xml. Edits republish; the guid is the file's
+  # Mela `id`, so keep that stable. Shows in Mela with a "Cooking" category.
+  - name: cooking
+    mode: rehost
+    discovery: melarecipe_dir
+    seed_dir: "sources/cooking"
+    display_name: "Cooking"
+    max_new_per_run: 100
+
   # --- MINDLINK (recipes you saved via your MindLink hub) ----------------
   # Pulls everything MindLink classified as a `recipe` and rehosts it, tagged
   # so you can tell — in the feed and inside Mela — that you saved it via

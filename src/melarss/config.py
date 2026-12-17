@@ -13,7 +13,7 @@ import yaml
 
 from .models import Category, Mode
 
-VALID_DISCOVERY = {"sitemap", "native_feed", "chef_page", "instagram", "index_page", "mindlink"}
+VALID_DISCOVERY = {"sitemap", "native_feed", "chef_page", "instagram", "index_page", "mindlink", "melarecipe_dir"}
 
 
 @dataclass
@@ -31,6 +31,7 @@ class SourceConfig:
     url: str | None = None
     index_urls: list[str] | None = None  # extra listing pages for index_page discovery
     seed_file: str | None = None
+    seed_dir: str | None = None  # folder of .melarecipe files (melarecipe_dir)
     url_pattern: str | None = None
 
     # extraction / rendering
@@ -86,6 +87,7 @@ def _coerce_source(name: str, raw: dict, defaults: dict) -> SourceConfig:
         url=merged.get("url"),
         index_urls=merged.get("index_urls"),
         seed_file=merged.get("seed_file"),
+        seed_dir=merged.get("seed_dir"),
         url_pattern=merged.get("url_pattern"),
         scraper_host=merged.get("scraper_host"),
         rehost_author=merged.get("rehost_author"),

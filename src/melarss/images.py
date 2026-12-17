@@ -34,12 +34,23 @@ def _downscale(raw: bytes) -> bytes | None:
     return out.getvalue()
 
 
+def _read_image(image_url: str, http) -> bytes:
+    """Bytes of an http(s) image, or of an inline ``data:...;base64,`` URL (a
+    .melarecipe carries its images inline as base64)."""
+    if image_url.startswith("data:"):
+        header, _, payload = image_url.partition(",")
+        if ";base64" not in header:
+            raise ValueError("only base64 data URLs are supported")
+        return base64.b64decode(payload)
+    return http.get_bytes(image_url)
+
+
 def self_host_image(image_url: str, dest: Path, http) -> bool:
     """Download + downscale `image_url` to `dest`. Returns True on success."""
     if not image_url:
         return False
     try:
-        raw = http.get_bytes(image_url)
+        raw = _read_image(image_url, http)
     except Exception:  # noqa: BLE001
         return False
     data = _downscale(raw)
