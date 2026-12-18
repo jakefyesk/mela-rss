@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-18T11:52:43.444285+00:00",
-  "count": 776,
+  "generated_at": "2026-12-18T17:15:40.217028+00:00",
+  "count": 777,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -357,7 +357,7 @@
       "discovered_at": "2026-07-13T17:17:30.289257+00:00",
       "content_hash": "5657325515f6926faa45b1e8f7c0413e681ca02a",
       "last_seen_at": "2026-07-13T17:17:30.289257+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false,
       "content_fingerprint": "8046d7d8565c147830c414b2eb12a9d541c659dc"
     },
@@ -21339,7 +21339,7 @@
       "content_hash": "9d2c7c920e21cab922c065cb269187ed484ab4d6",
       "content_fingerprint": "ffe8f7f1a9caf36a36ba3c9ae3d5a841c347b37f",
       "last_seen_at": "2026-10-14T11:00:10.520820+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "65092d9fa6431830a04135de1fc2d017994fb155": {
@@ -32213,6 +32213,47 @@
       "content_hash": "c724a9b76e4be323b28b1f06d45397aefea0abf5",
       "content_fingerprint": "fe394d7fb4b7e0c13a9fb9f52a5b1f6f52e7b1a4",
       "last_seen_at": "2026-12-17T21:42:40.411793+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "df65a928f76ab95d331a9eebe2eb84a26211357a": {
+      "dedup_key": "df65a928f76ab95d331a9eebe2eb84a26211357a",
+      "source": "justinesnacks",
+      "source_url": "https://justinesnacks.com/crispy-herb-egg-toast",
+      "page_url": "https://justinesnacks.com/crispy-herb-egg-toast/",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Crispy Herb Egg Toast",
+      "text": "",
+      "author": "Justine Doiron",
+      "cuisine": "American",
+      "categories": [
+        "Bread",
+        "Breakfast",
+        "Main Course",
+        "egg toast",
+        "poached eggs",
+        "toast"
+      ],
+      "ingredients": "# For the crispy herbs\n12 sage leaves\n2 sprigs fresh oregano\n4 tablespoons salted butter\n# For the toasts\n2 large eggs\n2 tablespoons mayonnaise\n1/2 teaspoon smoked paprika\n1/2 teaspoon Calabrian chili paste (or any chili paste you have on hand)\n2 thick slices of milk bread",
+      "instructions": "Preheat the oven to 375°F. On a rimmed sheet pan, add 12 sage leaves, leaves from 2 sprigs of oregano, and 4 tablespoons of butter.\nRoast for 4 minutes, shake the pan to make sure the butter is coating the herbs, then roast another 4 minutes until the herbs are darkened and crisp. Transfer the herbs to paper towels to drain.\nBring a pot of water to simmer and gently poach the eggs for 3 minutes each. Move to a plate.\nMix together 2 tablespoons of mayonnaise, 1/2 teaspoon of paprika, and 1/2 teaspoon of chili paste, seasoning with salt as preferred.\nToast the bread then top with a swipe of the smoky mayonnaise, a poached egg, and finish with the crispy herbs.",
+      "notes": "",
+      "nutrition": "Calories: 367 kcal\nProtein: 9 g\nCarbs: 11 g\nFat: 32 g\nServing size: 1 toast",
+      "yield_": "2 servings",
+      "prep_time": "PT10M",
+      "cook_time": "PT15M",
+      "total_time": "PT25M",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "image_url": "https://justinesnacks.com/wp-content/uploads/2026/12/Crispy-Sage-Egg-Toast.jpg",
+      "local_image": "",
+      "published_at": "2026-12-18T16:04:47+00:00",
+      "discovered_at": "2026-12-18T17:15:40.217028+00:00",
+      "content_hash": "49e86cb09ff35aa6738406a849283efb8eccb3e2",
+      "content_fingerprint": "2549271465e378b568acf9cfe1fa836afd519099",
+      "last_seen_at": "2026-12-18T17:15:40.217028+00:00",
       "in_feed": true,
       "backfill": false
     }

@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:54:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:17:05 +0000</lastBuildDate>
+    <item>
+      <title>Crispy Herb Egg Toast</title>
+      <link>https://justinesnacks.com/crispy-herb-egg-toast/</link>
+      <description>2 servings · PT25M</description>
+      <guid isPermaLink="false">df65a928f76ab95d331a9eebe2eb84a26211357a</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:47 +0000</pubDate>
+    </item>
     <item>
       <title>The Ultimate Shepherd's Pie</title>
       <link>https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/the-ultimate-shepherd-s-pie-e0baba85.html</link>
@@ -700,13 +707,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/irish-spice-bag</link>
       <description>This Irish Spice Bag combines crispy fried chicken, chips, capsicum and onion with a savoury spice mix and curry sauce. — 4 servings · PT1H30M</description>
       <guid isPermaLink="false">6989bbf82c2331a0bd3b5c40f686f5f1ed0a3c24</guid>
-      <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grilled Chicken, Sun-dried Tomato Pasta Salad</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/grilled-chicken-sun-dried-tomato-pasta-salad</link>
-      <description>This is my quick grilled chicken pasta salad with orecchiette, zucchini and smoky sun-dried tomato pesto. — 4 servings · PT30M</description>
-      <guid isPermaLink="false">ad991365b648e128e1e63bc475267f78dc81cee9</guid>
       <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
     </item>
   </channel>
