@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-18T17:15:40.217028+00:00",
+  "generated_at": "2026-12-18T21:29:57.361364+00:00",
   "count": 777,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -32219,7 +32219,7 @@
     "df65a928f76ab95d331a9eebe2eb84a26211357a": {
       "dedup_key": "df65a928f76ab95d331a9eebe2eb84a26211357a",
       "source": "justinesnacks",
-      "source_url": "https://justinesnacks.com/crispy-herb-egg-toast",
+      "source_url": "https://justinesnacks.com/crispy-herb-egg-toast/",
       "page_url": "https://justinesnacks.com/crispy-herb-egg-toast/",
       "mode": "link_through",
       "category": "recipe",
