@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T11:22:31.928543+00:00",
-  "count": 778,
+  "generated_at": "2026-12-19T16:24:41.080814+00:00",
+  "count": 779,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -318,7 +318,7 @@
       "discovered_at": "2026-07-13T17:17:30.289257+00:00",
       "content_hash": "c950e62bb9a070f83797a397b552074f6db248ce",
       "last_seen_at": "2026-07-13T17:17:30.289257+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false,
       "content_fingerprint": "dd575ef446b295d01f8b5543c9ff8181674007d8"
     },
@@ -21380,7 +21380,7 @@
       "content_hash": "cb64dcf68cbcb5e51bf4e8d17ac328e452f41de5",
       "content_fingerprint": "e8b1929b595fa9b637e6e21b4f99d86250f2ab8b",
       "last_seen_at": "2026-10-14T11:00:10.520820+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "fce4968d89ec83ffc71d454b1e1ff2aed2d133fd": {
@@ -32302,6 +32302,46 @@
       "content_hash": "aee82b29c044620fe22ebb31cc7b6a11a95ff4a7",
       "content_fingerprint": "8e21eb7c934f89c6ff25ea56b4308092cb995444",
       "last_seen_at": "2026-12-19T11:22:31.928543+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "45202e34f94bddb340929bc6d9fed9ff36323f80": {
+      "dedup_key": "45202e34f94bddb340929bc6d9fed9ff36323f80",
+      "source": "justinesnacks",
+      "source_url": "https://justinesnacks.com/orange-rolls",
+      "page_url": "https://justinesnacks.com/orange-rolls/",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Orange Rolls",
+      "text": "This is a family classic recipe for us, modeled after Pillsbury's orange rolls, but injected with orange flavor in every step, which of course makes them so much better. These rolls are swimming in an orange juice caramel, which thickens in the oven and makes them all gooey and glossy on the bottom. This means you don't need an icing on top, so we just add a quick orange juice glaze. Because if they are orange rolls, you can never have enough, right?",
+      "author": "Justine Doiron",
+      "cuisine": "American",
+      "categories": [
+        "Baking",
+        "Dessert",
+        "orange rolls",
+        "rolls",
+        "sweet rolls"
+      ],
+      "ingredients": "# For the starter\n23 grams bread flour\n120 grams water\n1 teaspoon orange zest\n# For the dough\n8 grams active dry yeast\n120 grams whole milk (between 100-110°F)\n42 grams unsalted butter (melted)\n45 grams granulated sugar\n1 large egg\n350 grams bread flour\n5 grams Diamond Crystal kosher salt\n1 teaspoon orange zest\n# For the filling\n113 grams salted butter (softened)\n150 grams dark brown sugar\n1 teaspoon orange zest\n1 teaspoon vanilla extract\n1 tablespoon all-purpose flour\n# For the caramel\n2 tablespoons (25g) brown sugar\n5 tablespoons (75g) maple syrup\n3 tablespoons (32g) orange juice\n3 tablespoons (55g) heavy cream\n1/2 teaspoon cinnamon\n# For the final glaze\n2 tablespoons (16g) orange juice\n1/4 cup (35g) powdered sugar",
+      "instructions": "Begin with the starter. Add 23 grams of bread flour, 120 grams of water, and 1 teaspoon of orange zest to a small pot. Place it over medium heat. Stir constantly for 5-6 minutes, until the starter goes from a thin mixture to a thick, gluey paste. Set aside to cool.\nStart your dough. In the bowl of a stand mixer, add 8 grams of active dry yeast, 120 grams of warm milk, 42 grams of melted butter, 45 grams of sugar, and 1 egg. Whisk together to combine. Add in the starter and whisk again until smooth.\nAdd 350 grams of bread flour, 5 grams of salt, and 1 teaspoon of orange zest. Using the hook attachment, mix on medium speed for 7-8 minutes until the dough is pulling away from the sides. It will be soft, but pull off a golf ball sized piece of dough and stretch it out until you can see light come through it. If it doesn’t break, your dough is good to rise. Cover and let rise for 1 hour.\nDuring this time, mix together 113 grams of butter, 150 grams of dark brown sugar, 1 teaspoon of orange zest, 1 teaspoon of vanilla extract, and 1 tablespoon of all-purpose flour until you have a soft, smooth paste. Set aside.\nWhen the dough has risen to about double in size, transfer it to a lightly floured surface. Roll the dough into a 12x18-inch rectangle. Dot the filling all over and spread it out evenly. Roll it up the 18-inch side to create an 12-inch log. Divide into 9 rolls and put them in a 9x9 inch pan.\nCover and let rise another 45 minutes. During this time whisk together 25 grams of brown sugar, 75 grams of maple syrup, 32 grams of orange juice, 55 grams of heavy cream, and 1/2 teaspoon of cinnamon for the caramel. Set aside and preheat the oven to 375°F convection or 400°F standard.\nWhen the rolls look puffed and ready, pour the caramel all over. The rolls will look like they’re swimming in it - a good thing!\nBake for 25-28 minutes, or until the rolls are deeply golden.\nWhisk together 16 grams of orange juice and 35 grams of powdered then brush this glaze all over the rolls. Eat warm or at room temperature!",
+      "notes": "",
+      "nutrition": "Calories: 445 kcal\nProtein: 7 g\nCarbs: 66 g\nFat: 18 g\nServing size: 1 roll",
+      "yield_": "9 servings",
+      "prep_time": "PT30M",
+      "cook_time": "PT30M",
+      "total_time": "PT2H45M",
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 165,
+      "image_url": "https://justinesnacks.com/wp-content/uploads/2026/12/Orange-Rolls-Being-Served.jpg",
+      "local_image": "",
+      "published_at": "2026-12-19T12:30:57+00:00",
+      "discovered_at": "2026-12-19T16:24:41.080814+00:00",
+      "content_hash": "1ae89974aa7675eef07f8bd416fbda824cba736c",
+      "content_fingerprint": "20f32ae19122199efd63d21d815b45bcdb332bdf",
+      "last_seen_at": "2026-12-19T16:24:41.080814+00:00",
       "in_feed": true,
       "backfill": false
     }
