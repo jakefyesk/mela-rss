@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T03:33:26.930787+00:00",
-  "count": 777,
+  "generated_at": "2026-12-19T11:22:31.928543+00:00",
+  "count": 778,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -21253,7 +21253,7 @@
       "content_hash": "8199ef6d2e7ece3e9c1a8fe2a5ceeb5b0aed2f53",
       "content_fingerprint": "9704ec0a113aac353f37358138662c83a52c220c",
       "last_seen_at": "2026-10-14T11:00:10.520820+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "27db98dfe35d88081c799d767bbd314502d0cf87": {
@@ -32254,6 +32254,54 @@
       "content_hash": "49e86cb09ff35aa6738406a849283efb8eccb3e2",
       "content_fingerprint": "2549271465e378b568acf9cfe1fa836afd519099",
       "last_seen_at": "2026-12-18T17:15:40.217028+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "ed2c5387937a6a192a88e7b117f13e7cf8275e2e": {
+      "dedup_key": "ed2c5387937a6a192a88e7b117f13e7cf8275e2e",
+      "source": "andycooks",
+      "source_url": "https://www.andy-cooks.com/blogs/recipes/stuffing-wrapped-in-bacon",
+      "page_url": "https://www.andy-cooks.com/blogs/recipes/stuffing-wrapped-in-bacon",
+      "mode": "link_through",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Stuffing Wrapped in Bacon",
+      "text": "A cheap and easy starter for Christmas. Apricot and sage stuffing balls wrapped in streaky bacon and baked until crispy. Roll them the day before.",
+      "author": "Andy Hearnden",
+      "cuisine": "British",
+      "categories": [
+        "Sides",
+        "Stuffing Wrapped in Bacon",
+        "British",
+        "Bacon",
+        "Starter",
+        "Holidays",
+        "bacon wrapped stuffing balls",
+        "apricot sage stuffing balls",
+        "British Christmas starter",
+        "crispy bacon stuffing bites",
+        "stuffing balls with dried apricots",
+        "make ahead Christmas starter",
+        "baked bacon wrapped stuffing"
+      ],
+      "ingredients": "1 large brown onion\n100g unsalted butter\n½ tsp allspice\n½ tsp ground white pepper\n½ tsp salt\n1 small bunch fresh sage\n150g dried breadcrumbs\n100g dried apricots\n2 eggs\n300g (or 10 - 12 strips) rindless streaky bacon",
+      "instructions": "Preheat your oven to 180°C fan-force or 200°C without a fan (350°F…\nPreheat your oven to 180°C fan-force or 200°C without a fan (350°F fan or 400°F without).\nPeel and finely dice the onion, dice the dried apricots, and finely…\nPeel and finely dice the onion, dice the dried apricots, and finely slice the sage leaves.\nPlace a large frying pan over medium heat. Add the butter and, once it’s melted, sweat the diced onion with ½ tsp salt. Stir often and cook for 4-5 minutes until translucent.\nOnce the onions are soft, add the dried apricots and sage before…\nOnce the onions are soft, add the dried apricots and sage before seasoning with white pepper and allspice. Cook out for 30 seconds.\nAdd the breadcrumbs, stir through and continue cooking for a further 2…\nAdd the breadcrumbs, stir through and continue cooking for a further 2 minutes. Transfer the mixture to a large bowl and set aside to cool slightly.\nIn a small bowl, use a fork to whisk together both eggs. Add the eggs to the breadcrumbs and mix quickly so the eggs don’t scramble.\nTake a small handful of the stuffing mixture and squeeze it together…\nTake a small handful of the stuffing mixture and squeeze it together with your hand to make a tight ball. Set aside and continue with the rest of the stuffing. Lay a piece of bacon on a chopping board. Place the ball of stuffing on one end and roll. Flip the roll over and lightly press on the top to flatten. Insert a cocktail stick through the centre of the bacon to hold everything together.\nBake in the oven for 40-45 minutes until golden brown and crispy. Allow to cool at room temperature for 5 minutes before serving.",
+      "notes": "",
+      "nutrition": "Calories: 222 calories\nProtein: 6.9g\nCarbs: 16.1g\nFat: 14.9g\nFiber: 1.6g\nSugar: 6.2g\nSodium: 254mg",
+      "yield_": "10 servings",
+      "prep_time": "PT30M",
+      "cook_time": "PT50M",
+      "total_time": "PT1H20M",
+      "prep_minutes": 30,
+      "cook_minutes": 50,
+      "total_minutes": 80,
+      "image_url": "https://www.andy-cooks.com/cdn/shop/files/Andy_Cooks_-_Stuffing_Wrapped_in_Crispy_Bacon_Recipe.jpg?crop=center&height=1200&v=1797395230&width=1200",
+      "local_image": "",
+      "published_at": "2026-12-18T21:40:10+00:00",
+      "discovered_at": "2026-12-19T11:22:31.928543+00:00",
+      "content_hash": "aee82b29c044620fe22ebb31cc7b6a11a95ff4a7",
+      "content_fingerprint": "8e21eb7c934f89c6ff25ea56b4308092cb995444",
+      "last_seen_at": "2026-12-19T11:22:31.928543+00:00",
       "in_feed": true,
       "backfill": false
     }

@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:34:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:23:58 +0000</lastBuildDate>
+    <item>
+      <title>Stuffing Wrapped in Bacon</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/stuffing-wrapped-in-bacon</link>
+      <description>A cheap and easy starter for Christmas. Apricot and sage stuffing balls wrapped in streaky bacon and baked until crispy. Roll them the day before. — 10 servings · PT1H20M</description>
+      <guid isPermaLink="false">ed2c5387937a6a192a88e7b117f13e7cf8275e2e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:40:10 +0000</pubDate>
+    </item>
     <item>
       <title>Crispy Herb Egg Toast</title>
       <link>https://justinesnacks.com/crispy-herb-egg-toast/</link>
@@ -700,13 +707,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/birria-nachos</link>
       <description>Crispy nachos topped with slow-braised birria chuck steak, melted tasty cheese, fresh pico de gallo and smoky chipotle crema. — 4 servings · PT4H45M</description>
       <guid isPermaLink="false">65092d9fa6431830a04135de1fc2d017994fb155</guid>
-      <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Irish Spice Bag</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/irish-spice-bag</link>
-      <description>This Irish Spice Bag combines crispy fried chicken, chips, capsicum and onion with a savoury spice mix and curry sauce. — 4 servings · PT1H30M</description>
-      <guid isPermaLink="false">6989bbf82c2331a0bd3b5c40f686f5f1ed0a3c24</guid>
       <pubDate>Wed, 14 Oct 2026 10:09:38 +0000</pubDate>
     </item>
   </channel>

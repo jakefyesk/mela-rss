@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:34:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:23:58 +0000</lastBuildDate>
+    <item>
+      <title>Stuffing Wrapped in Bacon</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/stuffing-wrapped-in-bacon</link>
+      <description>A cheap and easy starter for Christmas. Apricot and sage stuffing balls wrapped in streaky bacon and baked until crispy. Roll them the day before. — 10 servings · PT1H20M</description>
+      <guid isPermaLink="false">ed2c5387937a6a192a88e7b117f13e7cf8275e2e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:40:10 +0000</pubDate>
+    </item>
     <item>
       <title>Salt and Vinegar Hasselback Potato</title>
       <link>https://www.andy-cooks.com/blogs/recipes/salt-and-vinegar-hasselback-potato</link>
@@ -351,13 +358,6 @@
       <description>This is my crispy-chewy ramen noodle pancake with prawns, savoury seasoning, spring onion, Kewpie mayo and Bulldog sauce. — 1 serving · PT12M</description>
       <guid isPermaLink="false">f534bd4391be1472981a704983aa74b475c636f5</guid>
       <pubDate>Sun, 18 Oct 2026 21:20:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jollof Rice</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/jollof-rice</link>
-      <description>This is my Nigerian-style Jollof rice, slow-cooked with tomatoes, capsicum, Scotch bonnet chillies and spices for deep, fragrant flavour. — 4 servings · PT1H30M</description>
-      <guid isPermaLink="false">3d8471e82b807ef07b19a2a3820040d046ee0bf7</guid>
-      <pubDate>Wed, 14 Oct 2026 14:12:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
