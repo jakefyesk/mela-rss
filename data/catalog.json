@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-22T13:20:17.847374+00:00",
-  "count": 813,
+  "generated_at": "2026-12-22T22:41:23.244552+00:00",
+  "count": 814,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -21296,7 +21296,7 @@
       "content_hash": "b5c72d7279faf80cb864d50ec4cd0cd8cbf4f736",
       "content_fingerprint": "6d214ef1b8ed66b09ce3b098727fec86814f454b",
       "last_seen_at": "2026-10-14T11:00:10.520820+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "ad991365b648e128e1e63bc475267f78dc81cee9": {
@@ -34074,6 +34074,43 @@
       "content_fingerprint": "582a8775f2e74ede3126c88a5d2b7aeb5d9973cf",
       "last_seen_at": "2026-12-21T23:58:08.303657+00:00",
       "in_feed": false,
+      "backfill": false
+    },
+    "349daff5358bedf415c8677d9b3a0001ae235a02": {
+      "dedup_key": "349daff5358bedf415c8677d9b3a0001ae235a02",
+      "source": "joshuaweissman",
+      "source_url": "https://www.joshuaweissman.com/recipes/potatoes-dauphinoise-recipe",
+      "page_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/potatoes-dauphinoise-349daff5.html",
+      "mode": "rehost",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "Potatoes Dauphinoise",
+      "text": "",
+      "author": "Joshua Weissman",
+      "cuisine": "",
+      "categories": [
+        "Potatoes Dauphinoise",
+        "Chef Joshua Weissman recipe"
+      ],
+      "ingredients": "4lbs (1.8kg) russet potatoes, peeled\n4 cloves garlic, smashed and finely chopped\n1 tbsp (3g) thyme leaves, finely chopped\n2 ½ tsp (7g) kosher salt\n½ tsp (1g) freshly cracked black pepper\n½ cup (118ml) whole milk\n1 ½ cups (355ml) heavy cream\n½ cup (45g) finely grated parmigiano reggiano\n1 ½ cups (160g) coarsely grated gruyere cheese\nUnsalted butter, for greasing\n2 tbsp (30ml) olive oil\n½ cup (38g) panko breadcrumbs\n½ tsp (4g) fine sea salt\n2 tsp (1g) finely chopped dill\n1 tbsp (3g) thinly sliced chives\n1 tbsp (3g) finely chopped Italian parsley leaves",
+      "instructions": "Preheat the oven to 350℉ (176℃).\nThinly slice the potatoes into ⅛-inch (3mm) thick rounds using a mandolin (with the guard) or a sharp knife. Place the rounds in a bowl and set aside. Do not rinse the potatoes or do this step in advance as the starch from the potatoes is what will thicken the cream mixture while baking.\nIn a large bowl whisk together the garlic, thyme, salt, pepper, milk and heavy cream until evenly combined. Set aside.\nIn a separate small bowl evenly combine the parm and gruyere. Add half of the cheese mixture to the bowl with the cream and reserve the other half of the cheese for later.\nPour the cream and cheese mixture over the potatoes and toss to evenly combine the ingredients and coat each potato round.\nGenerously grease a 3.5 quart (3.3L) oval baking dish with unsalted butter on the bottom and sides. Evenly stack a small bunch of the potato slices in your hands and then place them vertically in the baking dish against the wall of the baking dish. Repeat this process, stacking and placing the potatoes around the outer ring of the baking dish until you have an even ring of potato slices that are packed enough so all the potatoes stand up on their own. Using the remaining potatoes, fill the inner circle of the baking dish with a stack of vertical potatoes. Pour the cream and cheese mixture evenly over all of the potatoes. Sprinkle the reserved cheese mixture over the top, cover with foil and bake in the preheated oven for 30 minutes.\nRemove the foil from the dish, increase the oven temperature to 400℉ (204℃), and bake for an additional 20-30 minutes or until the potatoes are fork tender and the top is golden brown. Remove from oven and let cool slightly before garnishing and serving.\nLine a sheet pan or plate with paper towels and set aside.\nIn a medium skillet over medium heat add the olive oil. Add the panko breadcrumbs and stir until the breadcrumbs are evenly saturated with the oil. Continue to cook the breadcrumbs, stirring often, for 3-4 minutes until the breadcrumbs are evenly toasted to golden brown. Stir in the sea salt and then pour the toasted breadcrumbs onto the paper towels to drain any excess oil.\nOnce the breadcrumbs have cooled, add them into a small bowl and toss with the herbs until evenly combined.\nGarnish the top of the baked potatoes with the herbed breadcrumbs, reserving some to serve on the side for anyone who wants more on their individual serving.",
+      "notes": "",
+      "nutrition": "",
+      "yield_": "",
+      "prep_time": "",
+      "cook_time": "",
+      "total_time": "",
+      "prep_minutes": null,
+      "cook_minutes": null,
+      "total_minutes": null,
+      "image_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/img/potatoes-dauphinoise-349daff5.jpg",
+      "local_image": "recipes/joshuaweissman/img/potatoes-dauphinoise-349daff5.jpg",
+      "published_at": "2026-12-22T15:31:41.089000+00:00",
+      "discovered_at": "2026-12-22T22:41:23.244552+00:00",
+      "content_hash": "be0a6dd50d3854f3faef00db2d0fd3f686a6b914",
+      "content_fingerprint": "84d9eee2f158d949c59c14559e93dc411fe8f06a",
+      "last_seen_at": "2026-12-22T22:41:23.244552+00:00",
+      "in_feed": true,
       "backfill": false
     }
   },
