@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-26T04:12:43.821974+00:00",
+  "generated_at": "2026-12-26T12:16:45.268946+00:00",
   "count": 814,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -34482,9 +34482,9 @@
     "640017dab4053d9cabae74f1254a9678fa9fa397": {
       "source": "jamieoliver",
       "source_url": "https://www.jamieoliver.com/recipes/books/",
-      "attempts": 3,
-      "last_attempt": "2026-09-17T16:02:57.630974+00:00",
-      "next_retry": "2026-09-25T16:02:57.630974+00:00"
+      "attempts": 4,
+      "last_attempt": "2026-12-26T12:16:45.268946+00:00",
+      "next_retry": "2027-01-11T12:16:45.268946+00:00"
     },
     "fae10b6b73d2aed574f0c3b14e85528cf155ebf2": {
       "source": "jamieoliver",
