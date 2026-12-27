@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-27T12:30:45.426122+00:00",
+  "generated_at": "2026-12-27T21:47:40.268634+00:00",
   "count": 817,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -34116,7 +34116,7 @@
     "0bf2a6cb9595affa64be5237da8fd511d7f31209": {
       "dedup_key": "0bf2a6cb9595affa64be5237da8fd511d7f31209",
       "source": "jamieoliver",
-      "source_url": "https://www.jamieoliver.com/recipes/chicken/my-thai-green-chicken-and-aubergine-traybake",
+      "source_url": "https://www.jamieoliver.com/recipes/chicken/my-thai-green-chicken-and-aubergine-traybake/",
       "page_url": "https://www.jamieoliver.com/recipes/chicken/my-thai-green-chicken-and-aubergine-traybake/",
       "mode": "link_through",
       "category": "recipe",
@@ -34158,7 +34158,7 @@
     "abe76ceea928342db340c8f4c8f2e2f579c158e6": {
       "dedup_key": "abe76ceea928342db340c8f4c8f2e2f579c158e6",
       "source": "jamieoliver",
-      "source_url": "https://www.jamieoliver.com/recipes/vegetables/giant-cauliflower-cheese-vol-au-vents",
+      "source_url": "https://www.jamieoliver.com/recipes/vegetables/giant-cauliflower-cheese-vol-au-vents/",
       "page_url": "https://www.jamieoliver.com/recipes/vegetables/giant-cauliflower-cheese-vol-au-vents/",
       "mode": "link_through",
       "category": "recipe",
@@ -34197,7 +34197,7 @@
     "f4a100ee83e3e17f47fbc1ce004c297bf909b43b": {
       "dedup_key": "f4a100ee83e3e17f47fbc1ce004c297bf909b43b",
       "source": "jamieoliver",
-      "source_url": "https://www.jamieoliver.com/recipes/chicken/chicken-and-veg-pie",
+      "source_url": "https://www.jamieoliver.com/recipes/chicken/chicken-and-veg-pie/",
       "page_url": "https://www.jamieoliver.com/recipes/chicken/chicken-and-veg-pie/",
       "mode": "link_through",
       "category": "recipe",
