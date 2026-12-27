@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:32:14 +0000</lastBuildDate>
+    <item>
+      <title>Thai green chicken &amp; aubergine traybake</title>
+      <link>https://www.jamieoliver.com/recipes/chicken/my-thai-green-chicken-and-aubergine-traybake/</link>
+      <description>Make Jamie Oliver’s one-pan Thai green chicken &amp; aubergine traybake – tender chicken thighs in a fragrant coconut curry sauce. An easy midweek meal. — 4 servings · PT1H</description>
+      <guid isPermaLink="false">0bf2a6cb9595affa64be5237da8fd511d7f31209</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Giant cauliflower cheese vol-au-vents</title>
+      <link>https://www.jamieoliver.com/recipes/vegetables/giant-cauliflower-cheese-vol-au-vents/</link>
+      <description>Golden puff pastry filled with tender cauliflower in a rich Cheddar and English mustard sauce – a 30-minute comfort-food classic by Jamie Oliver. — 6 servings · PT30M</description>
+      <guid isPermaLink="false">abe76ceea928342db340c8f4c8f2e2f579c158e6</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chicken &amp; veg pie</title>
+      <link>https://www.jamieoliver.com/recipes/chicken/chicken-and-veg-pie/</link>
+      <description>A hearty budget-friendly pie packed with tender chicken thighs, spinach and veg in a creamy mushroom sauce, topped with crispy chicken-skin pastry. — 8 servings · PT1H10M</description>
+      <guid isPermaLink="false">f4a100ee83e3e17f47fbc1ce004c297bf909b43b</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Sardine linguine</title>
       <link>https://www.jamieoliver.com/recipes/pasta/sardine-linguine/</link>
@@ -337,27 +358,6 @@
       <description>Looking for the perfect pick-me-up after a gym session? These Easy energy balls made with simple ingredients will help your body recover naturally. — 24 items · PT25M</description>
       <guid isPermaLink="false">188ef5cf828b8bfa69e23d720034fa577f536099</guid>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Loaded Caesar salad dip</title>
-      <link>https://www.jamieoliver.com/recipes/dips-salsas/loaded-caesar-salad-dip/</link>
-      <description>Enjoy all the flavours of a Caesar salad as a beautiful sharing platter – perfect for entertaining or a cosy night in! — 4 servings · PT15M</description>
-      <guid isPermaLink="false">a38f0d6a49b4437197c290bb4dc091d0e94791b0</guid>
-      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ultimate crab sandwich</title>
-      <link>https://www.jamieoliver.com/recipes/seafood/ultimate-crab-sandwich</link>
-      <description>Bring back fond memories of days spent by the coast with this ultimate crab sandwich, made with saffron mayo, cucumber ribbons and pickled samphire. — 1 serving · PT15M</description>
-      <guid isPermaLink="false">fef9b3543d6a37591c68b731c93bdc761f26da34</guid>
-      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sumptuous sardine spaghetti</title>
-      <link>https://www.jamieoliver.com/recipes/fish/sumptuous-sardine-spaghetti/</link>
-      <description>Sardines are the perfect tinned fish – oily, delicious and so full of flavour! Enjoy them in this simple pasta dish for a quick and easy dinner. — 2 servings · PT15M</description>
-      <guid isPermaLink="false">1c9a26fed47b2efaa17b19ca7c8871d625d10239</guid>
-      <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

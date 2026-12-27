@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:32:14 +0000</lastBuildDate>
     <item>
       <title>Potatoes Dauphinoise</title>
       <link>https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/potatoes-dauphinoise-349daff5.html</link>
@@ -141,6 +141,27 @@
       <description>Takeaway-style chicken chow mein at home: tender velveted chicken, egg noodles and crunchy vegetables tossed in soy and oyster sauce. — 4 servings · PT45M</description>
       <guid isPermaLink="false">33d6f01f21811e414b1ec21aa6ebeb15a4c226c9</guid>
       <pubDate>Thu, 03 Dec 2026 00:38:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thai green chicken &amp; aubergine traybake</title>
+      <link>https://www.jamieoliver.com/recipes/chicken/my-thai-green-chicken-and-aubergine-traybake/</link>
+      <description>Make Jamie Oliver’s one-pan Thai green chicken &amp; aubergine traybake – tender chicken thighs in a fragrant coconut curry sauce. An easy midweek meal. — 4 servings · PT1H</description>
+      <guid isPermaLink="false">0bf2a6cb9595affa64be5237da8fd511d7f31209</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Giant cauliflower cheese vol-au-vents</title>
+      <link>https://www.jamieoliver.com/recipes/vegetables/giant-cauliflower-cheese-vol-au-vents/</link>
+      <description>Golden puff pastry filled with tender cauliflower in a rich Cheddar and English mustard sauce – a 30-minute comfort-food classic by Jamie Oliver. — 6 servings · PT30M</description>
+      <guid isPermaLink="false">abe76ceea928342db340c8f4c8f2e2f579c158e6</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chicken &amp; veg pie</title>
+      <link>https://www.jamieoliver.com/recipes/chicken/chicken-and-veg-pie/</link>
+      <description>A hearty budget-friendly pie packed with tender chicken thighs, spinach and veg in a creamy mushroom sauce, topped with crispy chicken-skin pastry. — 8 servings · PT1H10M</description>
+      <guid isPermaLink="false">f4a100ee83e3e17f47fbc1ce004c297bf909b43b</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mapo Tofu</title>
@@ -686,27 +707,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/smoked-pineapple-upside-down-cake</link>
       <description>This smoked pineapple upside down cake has caramelised pineapple, cherries and a moist, buttery cake, baked in one cast iron pan. — 8 servings · PT1H20M</description>
       <guid isPermaLink="false">00eaaba10703570098ba67b13a6b5f7971da4176</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wholegrain mustard</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/mustard</link>
-      <description>This wholegrain mustard combines yellow and black mustard seeds with verjuice, cider vinegar and sauerkraut juice, fermented for five days. — 30 servings · PT1H</description>
-      <guid isPermaLink="false">208f82ef9af4aeb966fd2060c8731e5f567cd5d2</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nuoc cham</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/nuoc-cham</link>
-      <description>This Vietnamese nuoc cham is tangy, sweet and spicy with lime, fish sauce, garlic, carrot and chillies—ready in 10 minutes. — 20 servings · PT10M</description>
-      <guid isPermaLink="false">28639beab5466db5854febaed535a34af2446971</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grilled chicken sandwich</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/grilled-chicken-sandwich</link>
-      <description>This grilled chicken sandwich has chilli crisp mayo, crispy bacon, avocado and pickled red onions on toasted buns. — 4 servings · PT1H</description>
-      <guid isPermaLink="false">f95f3ba438aabe5602dc4a50f921a1075641387d</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:51 +0000</pubDate>
     </item>
   </channel>
