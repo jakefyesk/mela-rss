@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-27T21:47:40.268634+00:00",
+  "generated_at": "2026-12-28T04:19:36.170969+00:00",
   "count": 817,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
@@ -34599,9 +34599,9 @@
     "ebeea714935416e98b3354740c957aa3d7b0ad60": {
       "source": "jamieoliver",
       "source_url": "https://www.jamieoliver.com/recipes/books/shop/20-minute-meals/",
-      "attempts": 6,
-      "last_attempt": "2026-11-28T00:57:27.209435+00:00",
-      "next_retry": "2026-12-28T00:57:27.209435+00:00"
+      "attempts": 7,
+      "last_attempt": "2026-12-28T04:19:36.170969+00:00",
+      "next_retry": "2027-01-27T04:19:36.170969+00:00"
     },
     "640017dab4053d9cabae74f1254a9678fa9fa397": {
       "source": "jamieoliver",
