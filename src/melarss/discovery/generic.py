@@ -14,6 +14,7 @@ from ..extract import extract_recipe
 from ..models import Recipe
 from . import index_page, mob_chef, native_feed, sitemap
 from .instagram import InstagramAdapter
+from .melarecipe_dir import MelarecipeDirAdapter
 from .mindlink import MindLinkAdapter
 
 
@@ -110,4 +111,6 @@ def make_adapter(cfg: SourceConfig, http, *, backfill: bool = False):
         return InstagramAdapter(cfg, http)
     if cfg.discovery == "mindlink":
         return MindLinkAdapter(cfg, http)
+    if cfg.discovery == "melarecipe_dir":
+        return MelarecipeDirAdapter(cfg, http)
     return GenericAdapter(cfg, http, backfill=backfill)
