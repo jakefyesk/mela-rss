@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:32:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:12:38 +0000</lastBuildDate>
     <item>
       <title>Thai Red Curry with Pumpkin &amp; Chicken (Gaeng Phed Gai Fak Thong)</title>
       <link>https://jakefyesk.github.io/mela-rss/recipes/cooking/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.html</link>
@@ -18,7 +18,7 @@
       <category>Thai</category>
       <category>Curry</category>
       <category>Main</category>
-      <pubDate>Wed, 30 Dec 2026 13:31:21 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:11:01 +0000</pubDate>
     </item>
     <item>
       <title>Thai Breakfast Rice Soup with Shrimp (Khao Tom Goong)</title>
@@ -29,7 +29,14 @@
       <category>Thai</category>
       <category>Breakfast</category>
       <category>Soup</category>
-      <pubDate>Wed, 30 Dec 2026 13:31:21 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:11:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Most Luxurious French Toast (With Whipped Miso Maple Butter)</title>
+      <link>https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/the-most-luxurious-french-toast-with-whipped-miso-maple-butter-6b240068.html</link>
+      <description>The Most Luxurious French Toast (With Whipped Miso Maple Butter)</description>
+      <guid isPermaLink="false">6b240068bd93439324b462d18339dc76951a1dba</guid>
+      <pubDate>Wed, 30 Dec 2026 15:35:12 +0000</pubDate>
     </item>
     <item>
       <title>Scarpaccia (Tuscan Zucchini Tart)</title>
@@ -708,13 +715,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/arancini-alla-norma</link>
       <description>These vegetarian arancini are filled with eggplant, basil, ricotta and tomato, then crumbed and fried until golden and crisp. — 10 servings · PT2H30M</description>
       <guid isPermaLink="false">eb9103164c3cdac3884ed6f35fa653464f3a03cc</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quick pickled cucumber</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/quick-pickled-cucumber</link>
-      <description>This is my quick pickled cucumber with dill, chilli and peppercorns—ready once cooled and handy for cheese boards, salads or avocado toast. — 12 servings · PT20M</description>
-      <guid isPermaLink="false">f04742bf9390676468a143100d479c6e2c59b6cb</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-30T13:31:27.730062+00:00",
-  "count": 821,
+  "generated_at": "2026-12-30T23:11:09.611383+00:00",
+  "count": 822,
   "recipes": {
     "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f": {
       "dedup_key": "bc7687e0848a53b1a04dc0fbd035cebaca6e5a3f",
@@ -22229,7 +22229,7 @@
       "content_hash": "bd4540670459e7e021cdd2ff291da3ec1e73ea5c",
       "content_fingerprint": "5e9171e541ac9c86135cdfb5b5f48a2d4cc2af2e",
       "last_seen_at": "2026-10-14T16:20:11.894754+00:00",
-      "in_feed": true,
+      "in_feed": false,
       "backfill": false
     },
     "55a1486cf88e38c54bd793d0f55a8d71268f71b0": {
@@ -34368,11 +34368,11 @@
       "total_minutes": 40,
       "image_url": "https://jakefyesk.github.io/mela-rss/recipes/cooking/img/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.jpg",
       "local_image": "recipes/cooking/img/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.jpg",
-      "published_at": "2026-12-30T13:31:21.974318+00:00",
+      "published_at": "2026-12-30T23:11:01.578948+00:00",
       "discovered_at": "2026-12-28T16:11:28.823500+00:00",
       "content_hash": "923fdaeabdc8d3811e161c92a440b07f369a66b1",
       "content_fingerprint": "6240fb79c01cf301a0bb007b28c9149664ffb4a1",
-      "last_seen_at": "2026-12-30T13:31:27.730062+00:00",
+      "last_seen_at": "2026-12-30T23:11:09.611383+00:00",
       "in_feed": true,
       "backfill": false
     },
@@ -34406,11 +34406,48 @@
       "total_minutes": 45,
       "image_url": "https://jakefyesk.github.io/mela-rss/recipes/cooking/img/thai-breakfast-rice-soup-with-shrimp-khao-tom-goong-d6c844e5.jpg",
       "local_image": "recipes/cooking/img/thai-breakfast-rice-soup-with-shrimp-khao-tom-goong-d6c844e5.jpg",
-      "published_at": "2026-12-30T13:31:21.974182+00:00",
+      "published_at": "2026-12-30T23:11:01.578849+00:00",
       "discovered_at": "2026-12-28T16:11:28.823500+00:00",
       "content_hash": "60ff79ea6e2105e62e01f28b1c305c4f39bad3b9",
       "content_fingerprint": "d1ca410664a43fe8bb3f5b2884a13d0060e59f77",
-      "last_seen_at": "2026-12-30T13:31:27.730062+00:00",
+      "last_seen_at": "2026-12-30T23:11:09.611383+00:00",
+      "in_feed": true,
+      "backfill": false
+    },
+    "6b240068bd93439324b462d18339dc76951a1dba": {
+      "dedup_key": "6b240068bd93439324b462d18339dc76951a1dba",
+      "source": "joshuaweissman",
+      "source_url": "https://www.joshuaweissman.com/recipes/miso-maple-butter-french-toast-recipe",
+      "page_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/the-most-luxurious-french-toast-with-whipped-miso-maple-butter-6b240068.html",
+      "mode": "rehost",
+      "category": "recipe",
+      "saved_via": "",
+      "title": "The Most Luxurious French Toast (With Whipped Miso Maple Butter)",
+      "text": "",
+      "author": "Joshua Weissman",
+      "cuisine": "",
+      "categories": [
+        "The Most Luxurious French Toast (With Whipped Miso Maple Butter)",
+        "Chef Joshua Weissman recipe"
+      ],
+      "ingredients": "3 sticks or 1 ½ cups (340g) unsalted butter, at room temperature\n½ cup (130g) white miso\n⅓ cup (79ml) maple syrup\n½ cup (118ml) heavy whipping cream\n4 large eggs\n1 tsp (2g) ground cinnamon\n½ tsp (3g) fine sea salt\n½ cup (150g) sweetened condensed milk\n1 cup (236ml) whole milk\n½ cup (118ml) heavy whipping cream\n1 large loaf (450g) day old, unsliced bread such as brioche, white, milk or challah\n1-2 tbsp (14-28g) unsalted butter\n2 lemons, zested\nMaple syrup, to serve",
+      "instructions": "Place the softened butter, miso and maple syrup into a stand mixer fitted with the whisk attachment. Start the mixer on low just to combine all the ingredients and then increase the speed to high and whip for 4-5 minutes, scraping down the sides of the bowl as needed, until the butter is light and creamy and all the ingredients are evenly combined.\nReduce the mixer speed to medium and slowly drizzle in the heavy cream. Continue to whip the mixture for 1-2 minutes or until the heavy cream is incorporated and the mixture is light and fluffy. Keep the butter out at room temperature until ready to serve.\nIn a small bowl whisk together the eggs, cinnamon and salt until evenly combined and homogenous. Once combined, whisk in the sweetened condensed milk followed by the milk and heavy cream until combined. Set the custard aside.\nTrim the crust off the ends of the loaf of bread and then slice into 1 ½-inch (3.8cm) thick slices.\nPour the custard into a 9x13-inch (23x33cm) baking dish. Add 3 slices to the custard and let soak for 1 minute per side. Remove to a sheet tray and repeat with the remaining slices.\nPreheat a large skillet over medium heat and melt 1 tbsp of butter. When the butter is melted and bubbling, add a few slices of soaked bread into the pan, making sure not to overcrowd the pan. Cook for 2-3 minutes per side, or until the bread is golden brown and crisp on the outside but still warmed through, soft and custardy on the inside. Remove to a plate and continue to cook the French toast in batches, melting more butter in the pan as needed in between each batch.\nAdd a slice or two of French toast to each plate, top with a quenelle of miso butter, freshly grated lemon zest and a generous pour of maple syrup over the top and around the sides of the French toast. Serve immediately.",
+      "notes": "",
+      "nutrition": "",
+      "yield_": "",
+      "prep_time": "",
+      "cook_time": "",
+      "total_time": "",
+      "prep_minutes": null,
+      "cook_minutes": null,
+      "total_minutes": null,
+      "image_url": "https://jakefyesk.github.io/mela-rss/recipes/joshuaweissman/img/the-most-luxurious-french-toast-with-whipped-miso-maple-butter-6b240068.jpg",
+      "local_image": "recipes/joshuaweissman/img/the-most-luxurious-french-toast-with-whipped-miso-maple-butter-6b240068.jpg",
+      "published_at": "2026-12-30T15:35:12.971000+00:00",
+      "discovered_at": "2026-12-30T23:11:09.611383+00:00",
+      "content_hash": "cdbc9edae8c68ccea4e4a4f264f42387e9b40cc6",
+      "content_fingerprint": "0dd4842780482cd1bab82bb49503d475d0727c03",
+      "last_seen_at": "2026-12-30T23:11:09.611383+00:00",
       "in_feed": true,
       "backfill": false
     }
