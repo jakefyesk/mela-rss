@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:23:14 +0000</lastBuildDate>
     <item>
       <title>Thai Red Curry with Pumpkin &amp; Chicken (Gaeng Phed Gai Fak Thong)</title>
       <link>https://jakefyesk.github.io/mela-rss/recipes/cooking/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.html</link>
@@ -18,7 +18,7 @@
       <category>Thai</category>
       <category>Curry</category>
       <category>Main</category>
-      <pubDate>Fri, 01 Jan 2027 04:58:28 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 14:21:32 +0000</pubDate>
     </item>
     <item>
       <title>Thai Breakfast Rice Soup with Shrimp (Khao Tom Goong)</title>
@@ -29,7 +29,42 @@
       <category>Thai</category>
       <category>Breakfast</category>
       <category>Soup</category>
-      <pubDate>Fri, 01 Jan 2027 04:58:28 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 14:21:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Korean Beef Rice Bowls (Beef Bulgogi)</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/korean-beef-rice-bowls-beef-bulgogi</link>
+      <description>Cheap, easy Korean beef rice bowls from beef mince. Gochujang beef, short-grain rice and a fresh salad of zucchini, carrot and spinach. Makes 4 bowls. — 4 servings · PT40M</description>
+      <guid isPermaLink="false">903ce674110a105af6cac152207ed69d537527a1</guid>
+      <pubDate>Fri, 01 Jan 2027 04:56:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chicken and Broccoli Orecchiette</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/chicken-and-broccoli-orecchiette</link>
+      <description>A meal-prep pasta that's good hot or cold. Chicken and broccoli orecchiette with poached chicken in a broccoli, almond, pecorino and basil sauce. — 4 servings · PT1H50M</description>
+      <guid isPermaLink="false">cb62f01affbc35166104962bbf56c1cf590f8f67</guid>
+      <pubDate>Fri, 01 Jan 2027 04:56:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prawn Laksa Sauce</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/prawn-laksa-sauce</link>
+      <description>Laksa noodles in 10 minutes, straight from the freezer. A dry-style prawn laksa sauce with eggplant and beans, frozen in portions with raw prawns. — 6 servings · PT45M</description>
+      <guid isPermaLink="false">312edd65e93e26572a5d8898fcb857a729741296</guid>
+      <pubDate>Fri, 01 Jan 2027 04:56:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Miso Pork and Cabbage Sauce</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/miso-pork-and-cabbage-sauce</link>
+      <description>Freezer noodle cubes for busy nights. Miso pork and cabbage sauce with wombok, mushroom and corn, frozen in portions to toss through noodles in 10 minutes. — 6 servings · PT45M</description>
+      <guid isPermaLink="false">0eddf6f8548592b8ecd3fa4a482b5bb25ccbec70</guid>
+      <pubDate>Fri, 01 Jan 2027 04:55:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chicken Satay Sauce</title>
+      <link>https://www.andy-cooks.com/blogs/recipes/chicken-satay-sauce</link>
+      <description>Peanutty, salty and fresh with lime. Chicken satay sauce frozen in small pucks, so a bowl of satay noodles takes about 10 minutes on a busy night. — 4 servings · PT40M</description>
+      <guid isPermaLink="false">382a9cc89e22484c250d2c4234b205c74b479aa0</guid>
+      <pubDate>Fri, 01 Jan 2027 04:54:37 +0000</pubDate>
     </item>
     <item>
       <title>Sticky Citrus Salmon</title>
@@ -680,41 +715,6 @@
       <link>https://www.andy-cooks.com/blogs/recipes/coconut-chilli-chicken</link>
       <description>This is my grilled coconut chilli chicken with a smoky char, juicy meat and fresh cucumber, spring onions and pomegranate to serve. — 4 servings · PT4H30M</description>
       <guid isPermaLink="false">5527a63489ba39ef73462d24407f542058d41017</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beer can chicken</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/beer-can-chicken</link>
-      <description>This beer can chicken is a favourite Aussie BBQ method, roasted with olive oil and BBQ rub for juicy meat and easy cooking in the oven or BBQ. — 4 servings · PT1H20M</description>
-      <guid isPermaLink="false">55a1486cf88e38c54bd793d0f55a8d71268f71b0</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Toowoomba pasta</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/toowoomba-pasta</link>
-      <description>This is my creamy Toowoomba pasta with prawns, mushrooms, garlic, gochugaru, cream and Parmesan, finished with spring onions. — 4 servings · PT55M</description>
-      <guid isPermaLink="false">65553994e9ea093a291b09240a1de9aa0090abcf</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pan-fried chicken</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/pan-fried-chicken</link>
-      <description>This is my method for pan-fried chicken breast with golden, crispy skin and juicy meat, finished with a simple low-and-slow cook. — 1 serving · PT1H25M</description>
-      <guid isPermaLink="false">706f180f5e11e6692f62068c0a1f426a8bd6794e</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chicken stir fry</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/chicken-stir-fry</link>
-      <description>This simple chicken stir fry uses velveting for tender chicken, crisp capsicum, garlic and spring onions in a savoury soy and oyster sauce. — 4 servings · PT1H15M</description>
-      <guid isPermaLink="false">9a3aab5fe0c56f7fe1956549f36ae591325a83ad</guid>
-      <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adana kebab</title>
-      <link>https://www.andy-cooks.com/blogs/recipes/adana-kebab</link>
-      <description>This is my Adana kebab with hand-minced lamb grilled over charcoal, warm flatbreads, grilled bullhorn peppers and a fresh sumac salad. — 6 servings · PT1H20M</description>
-      <guid isPermaLink="false">adc88b1beecc8bb6b72e6d7f7b597b3b9c17e32e</guid>
       <pubDate>Wed, 14 Oct 2026 14:11:52 +0000</pubDate>
     </item>
   </channel>
