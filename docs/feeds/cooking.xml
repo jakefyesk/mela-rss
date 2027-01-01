@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>mela-rss</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:23:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:10:03 +0000</lastBuildDate>
     <item>
       <title>Thai Red Curry with Pumpkin &amp; Chicken (Gaeng Phed Gai Fak Thong)</title>
       <link>https://jakefyesk.github.io/mela-rss/recipes/cooking/thai-red-curry-with-pumpkin-chicken-gaeng-phed-gai-fak-thong-e872bfbc.html</link>
@@ -18,7 +18,7 @@
       <category>Thai</category>
       <category>Curry</category>
       <category>Main</category>
-      <pubDate>Fri, 01 Jan 2027 14:21:32 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:08:31 +0000</pubDate>
     </item>
     <item>
       <title>Thai Breakfast Rice Soup with Shrimp (Khao Tom Goong)</title>
@@ -29,7 +29,7 @@
       <category>Thai</category>
       <category>Breakfast</category>
       <category>Soup</category>
-      <pubDate>Fri, 01 Jan 2027 14:21:32 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:08:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
